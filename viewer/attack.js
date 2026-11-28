@@ -25,7 +25,8 @@ async function loadSummary(api) {
   try {
     if (!api) {
       const r = await fetch('../data/results/', { cache: 'no-cache' });
-      if (!r.ok || !(await r.text()).includes('attack_summary.json')) return null;
+      // no listing (static hosts like GitHub Pages): just try the file
+      if (r.ok && !(await r.text()).includes('attack_summary.json')) return null;
     }
     return await fetchJSON(url);
   } catch { return null; }

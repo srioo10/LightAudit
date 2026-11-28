@@ -5,8 +5,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 import streamlit as st
+import streamlit.components.v1 as components
 
 BUNDLES = ROOT / "bundles"
+SITE = "https://srioo10.github.io/LightAudit/viewer/index.html"  # the real web app, hosted on GitHub Pages
 WORD = {"CONSISTENT": "Consistent", "SUSPICIOUS": "Suspicious", "INSUFFICIENT": "Insufficient evidence", "CONFLICT": "Conflict"}
 MAX_MB = 15
 
@@ -23,7 +25,7 @@ def show_report(d: Path):
         st.write(f["text"] if isinstance(f["text"], str) else " ".join(map(str, f["text"])))
     rep = d / "report.html"
     if rep.exists():
-        st.iframe(rep.read_text(), height=1400)  # our own generated report, never raw user HTML
+        components.html(rep.read_text(), height=1400, scrolling=True)  # our own generated report, never raw user HTML
     else:
         st.image(str(d / "image.png"))
 
@@ -31,9 +33,8 @@ def show_report(d: Path):
 demo, upload = st.tabs(["Demo cases", "Audit your photo"])
 
 with demo:
-    index = json.loads((BUNDLES / "index.json").read_text())
-    pick = st.selectbox("Case", index, format_func=lambda b: f"{b['title']} ({WORD.get(b['verdict'], b['verdict'])})")
-    show_report(BUNDLES / pick["name"])
+    st.markdown(f"[Open full screen]({SITE})")
+    components.iframe(SITE, height=900, scrolling=True)
 
 with upload:
     st.info("This server has no GPU and no neural normal models, so uploads use rough image-gradient normals. "

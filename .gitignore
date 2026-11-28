@@ -16,9 +16,14 @@ data/multilum/*/
 data/mit_intrinsic/
 graphify-out/cache/
 
-# reports stay local only
-*.pdf
-*.pptx
+# reports, decks and tool output stay local
+presentation/
+graphify-out/
+.graphifyignore
 docs/report/
+docs/figures/
+docs/*.pdf
+bundles/*/report.html
+PRODUCT.md
+PLAN.md
 report/
-presentation/follow-the-sun/
