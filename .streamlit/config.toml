@@ -1,0 +1,8 @@
+[theme]
+base = "dark"
+
+[server]
+maxUploadSize = 15
+
+[client]
+toolbarMode = "minimal"

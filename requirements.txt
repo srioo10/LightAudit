@@ -1,0 +1,10 @@
+# Streamlit Cloud: core only (no torch, it doesn't fit the free 1GB box)
+streamlit
+numpy
+scipy
+scikit-learn
+scikit-image
+opencv-python-headless
+pillow
+matplotlib
+tqdm
