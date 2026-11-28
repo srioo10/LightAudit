@@ -1,0 +1,127 @@
+{
+ "n_scenes": 60,
+ "seeds": [
+  2000,
+  2059
+ ],
+ "n_rows": 522,
+ "n_pos": 55,
+ "features": [
+  "s_k",
+  "angle_k",
+  "w",
+  "f_size",
+  "f_spread",
+  "f_sharp",
+  "f_dir",
+  "f_norm",
+  "rho_max",
+  "sharp_area",
+  "mean_unc",
+  "has_glint",
+  "n_valid",
+  "spread_deg",
+  "is_largest_region"
+ ],
+ "threshold": 0.6690369438490494,
+ "threshold_alpha": 0.05,
+ "threshold_10": 0.41693867012258673,
+ "threshold_note": null,
+ "n_cal_scenes": 200,
+ "cal_seeds": [
+  1000,
+  1199
+ ],
+ "n_cal_scored": 168,
+ "cal_insufficient_rate": 0.16000000000000003,
+ "heldout_scenes": 12,
+ "heldout_rows": 107,
+ "heldout_region_auc": 0.9583333333333333,
+ "permutation_importance": [
+  {
+   "feature": "s_k",
+   "mean": 0.15345643939393933,
+   "std": 0.03601533173574251
+  },
+  {
+   "feature": "spread_deg",
+   "mean": 0.07258522727272723,
+   "std": 0.025523029365235015
+  },
+  {
+   "feature": "n_valid",
+   "mean": 0.01709280303030296,
+   "std": 0.009608243130742362
+  },
+  {
+   "feature": "angle_k",
+   "mean": 0.012026515151515094,
+   "std": 0.022123652379413824
+  },
+  {
+   "feature": "w",
+   "mean": 0.008096590909090845,
+   "std": 0.007202418939822285
+  },
+  {
+   "feature": "f_norm",
+   "mean": 0.004829545454545397,
+   "std": 0.004480878092545835
+  },
+  {
+   "feature": "has_glint",
+   "mean": 0.0003314393939393312,
+   "std": 0.0014447108240901883
+  },
+  {
+   "feature": "f_dir",
+   "mean": 0.0,
+   "std": 0.0
+  },
+  {
+   "feature": "is_largest_region",
+   "mean": 0.0,
+   "std": 0.0
+  },
+  {
+   "feature": "f_spread",
+   "mean": -4.73484848485195e-05,
+   "std": 0.00020638726058433592
+  },
+  {
+   "feature": "f_size",
+   "mean": -9.469696969700015e-05,
+   "std": 0.00028409090909094496
+  },
+  {
+   "feature": "mean_unc",
+   "mean": -0.0001420454545455252,
+   "std": 0.00224643487959782
+  },
+  {
+   "feature": "f_sharp",
+   "mean": -0.0008049242424243153,
+   "std": 0.003670958290947358
+  },
+  {
+   "feature": "sharp_area",
+   "mean": -0.0021780303030304094,
+   "std": 0.0011244642127876928
+  },
+  {
+   "feature": "rho_max",
+   "mean": -0.0025094696969697626,
+   "std": 0.005274842223757726
+  }
+ ],
+ "calibration_file": "calib_default.json",
+ "calibration_used": {
+  "h": 14.0,
+  "T": 1.5,
+  "tau_img": 6.2943088485391545,
+  "w_min": 0.35
+ },
+ "model": "HistGradientBoostingClassifier(max_iter=200, learning_rate=0.05, max_leaf_nodes=15, l2=1.0)",
+ "composites": "normal scenes: car (even i) / distractor (odd i); damage scenes (i % 10 >= 7): dent in panel mode; delta ~ U[20, 180] deg; plus the pristine audit of every scene",
+ "timestamp": "2026-11-15T03:56:44+00:00"
+}

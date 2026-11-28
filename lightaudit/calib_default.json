@@ -1,0 +1,30 @@
+{
+ "h": 14,
+ "T": 1.5,
+ "cov68": 0.6976744186046512,
+ "cov95": 0.8985200845665962,
+ "tau_img_05": 6.2943088485391545,
+ "tau_img_10": 5.530738695362592,
+ "soft_contrast": 0.42475610971450806,
+ "shadow_levels_max": 0.2863132674453429,
+ "n_shadow": 190,
+ "n_panel": 59,
+ "tau_panel_T_05": 1.6820608576737794,
+ "tau_panel_Tr_05": 5.651070517174165,
+ "tau_panel_T_10": 0.9283949529118485,
+ "tau_panel_Tr_10": 3.4354138254960715,
+ "tau_ref_factor": 1.0,
+ "w_min": 0.35,
+ "n_cal": 200,
+ "n_shape_scenes": 120,
+ "n_shape_regions": 473,
+ "n_scored": 161,
+ "insufficient_rate": 0.19499999999999995,
+ "seeds": [
+  1000,
+  1199
+ ],
+ "date": "2026-11-15",
+ "normals": "noisy_gt(8)",
+ "cue": "ls"
+}

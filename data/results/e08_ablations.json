@@ -1,0 +1,364 @@
+{
+ "experiment": "E8",
+ "suite": "quick",
+ "caveat": "synthetic scenes with simulated normal predictors unless stated",
+ "calibration": {
+  "h": 14,
+  "T": 1.5,
+  "cov68": 0.6976744186046512,
+  "cov95": 0.8985200845665962,
+  "tau_img_05": 6.2943088485391545,
+  "tau_img_10": 5.530738695362592,
+  "w_min": 0.35,
+  "n_cal": 200,
+  "seeds": [
+   1000,
+   1199
+  ],
+  "date": "2026-11-15",
+  "source": "calib_default.json"
+ },
+ "timestamp": "2026-11-15T03:58:38+00:00",
+ "python": "3.11.4",
+ "platform": "Windows-10-10.0.26200-SP0",
+ "target": "car",
+ "table": [
+  {
+   "ablation": "rule, C1 (shading)",
+   "variant": "C1",
+   "score": "score",
+   "available": true,
+   "auc": 0.6303703703703704,
+   "auc_ci": [
+    0.5196203703703705,
+    0.7314907407407407
+   ],
+   "tpr5_d90": 0.4,
+   "tpr5_d90_ci": [
+    0.2,
+    0.8
+   ],
+   "mdi_fpr5": 135.0,
+   "mdi_fpr5_interp": 112.5,
+   "abstain_pristine": 0.13333333333333333,
+   "abstain_comp": 0.2074074074074074,
+   "n_neg": 15,
+   "n_pos_d90": 15,
+   "n_pos_d30plus": 90
+  },
+  {
+   "ablation": "rule, C1+C2",
+   "variant": "C1+C2",
+   "score": "score",
+   "available": true,
+   "auc": 0.6511111111111111,
+   "auc_ci": [
+    0.5437037037037037,
+    0.744537037037037
+   ],
+   "tpr5_d90": 0.6,
+   "tpr5_d90_ci": [
+    0.3333333333333333,
+    0.8666666666666667
+   ],
+   "mdi_fpr5": 60.0,
+   "mdi_fpr5_interp": 57.5,
+   "abstain_pristine": 0.13333333333333333,
+   "abstain_comp": 0.2074074074074074,
+   "n_neg": 15,
+   "n_pos_d90": 15,
+   "n_pos_d30plus": 90
+  },
+  {
+   "ablation": "rule, default (silhouette weight 0, same as C1+C2)",
+   "variant": "C1+C2+C3",
+   "score": "score",
+   "available": true,
+   "auc": 0.6511111111111111,
+   "auc_ci": [
+    0.5437037037037037,
+    0.744537037037037
+   ],
+   "tpr5_d90": 0.6,
+   "tpr5_d90_ci": [
+    0.3333333333333333,
+    0.8666666666666667
+   ],
+   "mdi_fpr5": 60.0,
+   "mdi_fpr5_interp": 57.5,
+   "abstain_pristine": 0.13333333333333333,
+   "abstain_comp": 0.2074074074074074,
+   "n_neg": 15,
+   "n_pos_d90": 15,
+   "n_pos_d30plus": 90
+  },
+  {
+   "ablation": "with silhouette cue (w_contour = 0.5)",
+   "variant": "contour0.5",
+   "score": "score",
+   "available": true,
+   "auc": 0.6155555555555555,
+   "auc_ci": [
+    0.5014537037037038,
+    0.7200092592592592
+   ],
+   "tpr5_d90": 0.4,
+   "tpr5_d90_ci": [
+    0.2,
+    0.6666666666666666
+   ],
+   "mdi_fpr5": 135.0,
+   "mdi_fpr5_interp": 112.5,
+   "abstain_pristine": 0.13333333333333333,
+   "abstain_comp": 0.2074074074074074,
+   "n_neg": 15,
+   "n_pos_d90": 15,
+   "n_pos_d30plus": 90
+  },
+  {
+   "ablation": "RANK baseline (shading)",
+   "variant": "RANK",
+   "score": "score",
+   "available": true,
+   "auc": 0.5725925925925925,
+   "auc_ci": [
+    0.4566388888888889,
+    0.6863333333333334
+   ],
+   "tpr5_d90": 0.4,
+   "tpr5_d90_ci": [
+    0.13333333333333333,
+    0.6666666666666666
+   ],
+   "mdi_fpr5": null,
+   "mdi_fpr5_interp": null,
+   "abstain_pristine": 0.13333333333333333,
+   "abstain_comp": 0.2,
+   "n_neg": 15,
+   "n_pos_d90": 15,
+   "n_pos_d30plus": 90
+  },
+  {
+   "ablation": "KDE calibration off (h=10, T=1)",
+   "variant": "noKDEcal",
+   "score": "score",
+   "available": true,
+   "auc": 0.6585185185185185,
+   "auc_ci": [
+    0.5492314814814815,
+    0.7581666666666667
+   ],
+   "tpr5_d90": 0.4,
+   "tpr5_d90_ci": [
+    0.2,
+    0.6683333333333318
+   ],
+   "mdi_fpr5": 135.0,
+   "mdi_fpr5_interp": 123.75,
+   "abstain_pristine": 0.13333333333333333,
+   "abstain_comp": 0.2,
+   "n_neg": 15,
+   "n_pos_d90": 15,
+   "n_pos_d30plus": 90
+  },
+  {
+   "ablation": "w_min = 0.25",
+   "variant": "wmin0.25",
+   "score": "score",
+   "available": true,
+   "auc": 0.6511111111111111,
+   "auc_ci": [
+    0.5437037037037037,
+    0.744537037037037
+   ],
+   "tpr5_d90": 0.6,
+   "tpr5_d90_ci": [
+    0.3333333333333333,
+    0.8666666666666667
+   ],
+   "mdi_fpr5": 60.0,
+   "mdi_fpr5_interp": 57.5,
+   "abstain_pristine": 0.13333333333333333,
+   "abstain_comp": 0.2074074074074074,
+   "n_neg": 15,
+   "n_pos_d90": 15,
+   "n_pos_d30plus": 90
+  },
+  {
+   "ablation": "w_min = 0.50",
+   "variant": "wmin0.50",
+   "score": "score",
+   "available": true,
+   "auc": 0.6511111111111111,
+   "auc_ci": [
+    0.5437037037037037,
+    0.744537037037037
+   ],
+   "tpr5_d90": 0.6,
+   "tpr5_d90_ci": [
+    0.3333333333333333,
+    0.8666666666666667
+   ],
+   "mdi_fpr5": 60.0,
+   "mdi_fpr5_interp": 57.5,
+   "abstain_pristine": 0.13333333333333333,
+   "abstain_comp": 0.2074074074074074,
+   "n_neg": 15,
+   "n_pos_d90": 15,
+   "n_pos_d30plus": 90
+  },
+  {
+   "ablation": "no leave-one-out (global consensus)",
+   "variant": "noLOO",
+   "score": "score",
+   "available": true,
+   "auc": 0.6,
+   "auc_ci": [
+    0.48217592592592595,
+    0.7144722222222222
+   ],
+   "tpr5_d90": 0.3333333333333333,
+   "tpr5_d90_ci": [
+    0.13333333333333333,
+    0.6666666666666666
+   ],
+   "mdi_fpr5": 180.0,
+   "mdi_fpr5_interp": 146.25,
+   "abstain_pristine": 0.13333333333333333,
+   "abstain_comp": 0.2074074074074074,
+   "n_neg": 15,
+   "n_pos_d90": 15,
+   "n_pos_d30plus": 90
+  },
+  {
+   "ablation": "arbiter (default cues)",
+   "variant": "C1+C2+C3",
+   "score": "arb_score",
+   "available": true,
+   "auc": 0.6481481481481481,
+   "auc_ci": [
+    0.5414722222222222,
+    0.7526018518518518
+   ],
+   "tpr5_d90": 0.5333333333333333,
+   "tpr5_d90_ci": [
+    0.26666666666666666,
+    0.8
+   ],
+   "mdi_fpr5": 90.0,
+   "mdi_fpr5_interp": 87.0,
+   "abstain_pristine": 0.13333333333333333,
+   "abstain_comp": 0.2074074074074074,
+   "n_neg": 15,
+   "n_pos_d90": 15,
+   "n_pos_d30plus": 90
+  }
+ ],
+ "region_backend": {
+  "gt": {
+   "auc": 0.7777777777777778,
+   "tpr_tau": 0.6666666666666666,
+   "fpr_tau": 0.0,
+   "loc_tau": 0.6666666666666666,
+   "abstain_pristine": 0.0,
+   "abstain_comp": 0.0,
+   "n_pristine": 3,
+   "n_spliced": 3
+  },
+  "slic": {
+   "auc": 0.7777777777777778,
+   "tpr_tau": 0.0,
+   "fpr_tau": 0.0,
+   "loc_tau": 0.0,
+   "abstain_pristine": 0.6666666666666666,
+   "abstain_comp": 0.3333333333333333,
+   "n_pristine": 3,
+   "n_spliced": 3
+  }
+ },
+ "n_seg_scenes": 3,
+ "arbiter": {
+  "threshold": 0.6690369438490494,
+  "permutation_importance": [
+   {
+    "feature": "s_k",
+    "mean": 0.15345643939393933,
+    "std": 0.03601533173574251
+   },
+   {
+    "feature": "spread_deg",
+    "mean": 0.07258522727272723,
+    "std": 0.025523029365235015
+   },
+   {
+    "feature": "n_valid",
+    "mean": 0.01709280303030296,
+    "std": 0.009608243130742362
+   },
+   {
+    "feature": "angle_k",
+    "mean": 0.012026515151515094,
+    "std": 0.022123652379413824
+   },
+   {
+    "feature": "w",
+    "mean": 0.008096590909090845,
+    "std": 0.007202418939822285
+   },
+   {
+    "feature": "f_norm",
+    "mean": 0.004829545454545397,
+    "std": 0.004480878092545835
+   },
+   {
+    "feature": "has_glint",
+    "mean": 0.0003314393939393312,
+    "std": 0.0014447108240901883
+   },
+   {
+    "feature": "f_dir",
+    "mean": 0.0,
+    "std": 0.0
+   },
+   {
+    "feature": "is_largest_region",
+    "mean": 0.0,
+    "std": 0.0
+   },
+   {
+    "feature": "f_spread",
+    "mean": -4.73484848485195e-05,
+    "std": 0.00020638726058433592
+   },
+   {
+    "feature": "f_size",
+    "mean": -9.469696969700015e-05,
+    "std": 0.00028409090909094496
+   },
+   {
+    "feature": "mean_unc",
+    "mean": -0.0001420454545455252,
+    "std": 0.00224643487959782
+   },
+   {
+    "feature": "f_sharp",
+    "mean": -0.0008049242424243153,
+    "std": 0.003670958290947358
+   },
+   {
+    "feature": "sharp_area",
+    "mean": -0.0021780303030304094,
+    "std": 0.0011244642127876928
+   },
+   {
+    "feature": "rho_max",
+    "mean": -0.0025094696969697626,
+    "std": 0.005274842223757726
+   }
+  ],
+  "heldout_region_auc": 0.9583333333333333,
+  "n_rows": 522,
+  "n_scenes": 60
+ },
+ "notes": "w_min variants keep the calibrated tau (calibrated at w_min = 0.35). Arbiter abstains where the rule abstains (INSUFFICIENT -> score -inf). Region-backend comparison uses all cues and the calibrated tau; slic regions are re-audited from scratch."
+}

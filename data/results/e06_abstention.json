@@ -1,0 +1,1168 @@
+{
+ "experiment": "E6",
+ "suite": "quick",
+ "caveat": "synthetic scenes with simulated normal predictors unless stated",
+ "calibration": {
+  "h": 14,
+  "T": 1.5,
+  "cov68": 0.6976744186046512,
+  "cov95": 0.8985200845665962,
+  "tau_img_05": 6.2943088485391545,
+  "tau_img_10": 5.530738695362592,
+  "w_min": 0.35,
+  "n_cal": 200,
+  "seeds": [
+   1000,
+   1199
+  ],
+  "date": "2026-11-15",
+  "source": "calib_default.json"
+ },
+ "timestamp": "2026-11-15T03:58:15+00:00",
+ "python": "3.11.4",
+ "platform": "Windows-10-10.0.26200-SP0",
+ "conditions": [
+  "normal",
+  "overcast",
+  "multi",
+  "lowres"
+ ],
+ "n_per_set": 5,
+ "splice": "car pasted at delta = 90 deg",
+ "operating_point": {
+  "w_min": 0.35,
+  "tau": 6.2943088485391545
+ },
+ "verdict_distribution": {
+  "normal": {
+   "pristine": {
+    "n": 5,
+    "fractions": {
+     "CONSISTENT": 1.0,
+     "SUSPICIOUS": 0.0,
+     "INSUFFICIENT": 0.0,
+     "CONFLICT": 0.0
+    },
+    "decided": 5,
+    "coverage": 1.0,
+    "accuracy_decided": 1.0,
+    "accuracy_decided_ci": [
+     1.0,
+     1.0
+    ],
+    "false_alarm_decided": 0.0
+   },
+   "spliced": {
+    "n": 5,
+    "fractions": {
+     "CONSISTENT": 0.2,
+     "SUSPICIOUS": 0.8,
+     "INSUFFICIENT": 0.0,
+     "CONFLICT": 0.0
+    },
+    "decided": 5,
+    "coverage": 1.0,
+    "accuracy_decided": 0.8,
+    "accuracy_decided_ci": [
+     0.4,
+     1.0
+    ],
+    "false_alarm_decided": null
+   }
+  },
+  "overcast": {
+   "pristine": {
+    "n": 5,
+    "fractions": {
+     "CONSISTENT": 0.2,
+     "SUSPICIOUS": 0.0,
+     "INSUFFICIENT": 0.8,
+     "CONFLICT": 0.0
+    },
+    "decided": 1,
+    "coverage": 0.2,
+    "accuracy_decided": 1.0,
+    "accuracy_decided_ci": [
+     1.0,
+     1.0
+    ],
+    "false_alarm_decided": 0.0
+   },
+   "spliced": {
+    "n": 5,
+    "fractions": {
+     "CONSISTENT": 0.0,
+     "SUSPICIOUS": 0.2,
+     "INSUFFICIENT": 0.8,
+     "CONFLICT": 0.0
+    },
+    "decided": 1,
+    "coverage": 0.2,
+    "accuracy_decided": 1.0,
+    "accuracy_decided_ci": [
+     1.0,
+     1.0
+    ],
+    "false_alarm_decided": null
+   }
+  },
+  "multi": {
+   "pristine": {
+    "n": 5,
+    "fractions": {
+     "CONSISTENT": 0.0,
+     "SUSPICIOUS": 0.0,
+     "INSUFFICIENT": 0.4,
+     "CONFLICT": 0.6
+    },
+    "decided": 0,
+    "coverage": 0.0,
+    "accuracy_decided": null,
+    "accuracy_decided_ci": [
+     null,
+     null
+    ],
+    "false_alarm_decided": null
+   },
+   "spliced": {
+    "n": 5,
+    "fractions": {
+     "CONSISTENT": 0.0,
+     "SUSPICIOUS": 0.0,
+     "INSUFFICIENT": 0.2,
+     "CONFLICT": 0.8
+    },
+    "decided": 0,
+    "coverage": 0.0,
+    "accuracy_decided": null,
+    "accuracy_decided_ci": [
+     null,
+     null
+    ],
+    "false_alarm_decided": null
+   }
+  },
+  "lowres": {
+   "pristine": {
+    "n": 5,
+    "fractions": {
+     "CONSISTENT": 0.6,
+     "SUSPICIOUS": 0.0,
+     "INSUFFICIENT": 0.4,
+     "CONFLICT": 0.0
+    },
+    "decided": 3,
+    "coverage": 0.6,
+    "accuracy_decided": 1.0,
+    "accuracy_decided_ci": [
+     1.0,
+     1.0
+    ],
+    "false_alarm_decided": 0.0
+   },
+   "spliced": {
+    "n": 5,
+    "fractions": {
+     "CONSISTENT": 0.2,
+     "SUSPICIOUS": 0.2,
+     "INSUFFICIENT": 0.4,
+     "CONFLICT": 0.2
+    },
+    "decided": 2,
+    "coverage": 0.4,
+    "accuracy_decided": 0.5,
+    "accuracy_decided_ci": [
+     0.0,
+     1.0
+    ],
+    "false_alarm_decided": null
+   }
+  }
+ },
+ "risk_coverage": [
+  {
+   "w_min": 0.25,
+   "tau_mult": 0.5,
+   "tau": 3.1471544242695773,
+   "normal": {
+    "coverage": 0.9,
+    "risk": 0.2222222222222222,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.0,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.4,
+    "risk": 0.25,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.375,
+    "risk": 0.2,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.25,
+   "tau_mult": 0.75,
+   "tau": 4.720731636404366,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.1,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.0,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.17647058823529413,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.25,
+   "tau_mult": 1.0,
+   "tau": 6.2943088485391545,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.1,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.0,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.2,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.11764705882352941,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.25,
+   "tau_mult": 1.25,
+   "tau": 7.867886060673943,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.25,
+   "tau_mult": 1.5,
+   "tau": 9.441463272808733,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.25,
+   "tau_mult": 2.0,
+   "tau": 12.588617697078309,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.25,
+   "tau_mult": 3.0,
+   "tau": 18.882926545617465,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.25,
+   "tau_mult": 5.0,
+   "tau": 31.47154424269577,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.35,
+   "tau_mult": 0.5,
+   "tau": 3.1471544242695773,
+   "normal": {
+    "coverage": 0.9,
+    "risk": 0.2222222222222222,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.0,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.4,
+    "risk": 0.25,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.375,
+    "risk": 0.2,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.35,
+   "tau_mult": 0.75,
+   "tau": 4.720731636404366,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.1,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.0,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.17647058823529413,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.35,
+   "tau_mult": 1.0,
+   "tau": 6.2943088485391545,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.1,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.0,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.2,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.11764705882352941,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.35,
+   "tau_mult": 1.25,
+   "tau": 7.867886060673943,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.35,
+   "tau_mult": 1.5,
+   "tau": 9.441463272808733,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.35,
+   "tau_mult": 2.0,
+   "tau": 12.588617697078309,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.35,
+   "tau_mult": 3.0,
+   "tau": 18.882926545617465,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.35,
+   "tau_mult": 5.0,
+   "tau": 31.47154424269577,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.5,
+   "tau_mult": 0.5,
+   "tau": 3.1471544242695773,
+   "normal": {
+    "coverage": 0.9,
+    "risk": 0.2222222222222222,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.0,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.4,
+    "risk": 0.25,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.375,
+    "risk": 0.2,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.5,
+   "tau_mult": 0.75,
+   "tau": 4.720731636404366,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.1,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.0,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.17647058823529413,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.5,
+   "tau_mult": 1.0,
+   "tau": 6.2943088485391545,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.1,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.0,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.2,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.11764705882352941,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.5,
+   "tau_mult": 1.25,
+   "tau": 7.867886060673943,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.5,
+   "tau_mult": 1.5,
+   "tau": 9.441463272808733,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.5,
+   "tau_mult": 2.0,
+   "tau": 12.588617697078309,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.5,
+   "tau_mult": 3.0,
+   "tau": 18.882926545617465,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.5,
+   "tau_mult": 5.0,
+   "tau": 31.47154424269577,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.65,
+   "tau_mult": 0.5,
+   "tau": 3.1471544242695773,
+   "normal": {
+    "coverage": 0.9,
+    "risk": 0.2222222222222222,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.0,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.4,
+    "risk": 0.25,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.375,
+    "risk": 0.2,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.65,
+   "tau_mult": 0.75,
+   "tau": 4.720731636404366,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.1,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.0,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.17647058823529413,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.65,
+   "tau_mult": 1.0,
+   "tau": 6.2943088485391545,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.1,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.0,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.2,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.11764705882352941,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.65,
+   "tau_mult": 1.25,
+   "tau": 7.867886060673943,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.65,
+   "tau_mult": 1.5,
+   "tau": 9.441463272808733,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.65,
+   "tau_mult": 2.0,
+   "tau": 12.588617697078309,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.65,
+   "tau_mult": 3.0,
+   "tau": 18.882926545617465,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  },
+  {
+   "w_min": 0.65,
+   "tau_mult": 5.0,
+   "tau": 31.47154424269577,
+   "normal": {
+    "coverage": 1.0,
+    "risk": 0.5,
+    "n": 10
+   },
+   "overcast": {
+    "coverage": 0.2,
+    "risk": 0.5,
+    "n": 10
+   },
+   "multi": {
+    "coverage": 0.0,
+    "risk": null,
+    "n": 10
+   },
+   "lowres": {
+    "coverage": 0.5,
+    "risk": 0.4,
+    "n": 10
+   },
+   "all": {
+    "coverage": 0.425,
+    "risk": 0.47058823529411764,
+    "n": 40
+   }
+  }
+ ],
+ "w_min_grid": [
+  0.25,
+  0.35,
+  0.5,
+  0.65
+ ],
+ "tau_mult_grid": [
+  0.5,
+  0.75,
+  1.0,
+  1.25,
+  1.5,
+  2.0,
+  3.0,
+  5.0
+ ],
+ "pristine_seeds": [
+  3150,
+  3154
+ ],
+ "spliced_seeds": [
+  3000,
+  3004
+ ]
+}

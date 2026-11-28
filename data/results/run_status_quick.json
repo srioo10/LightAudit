@@ -1,0 +1,42 @@
+{
+ "E1": {
+  "ok": true,
+  "seconds": 8.6
+ },
+ "E2": {
+  "ok": true,
+  "seconds": 7.1
+ },
+ "E3": {
+  "ok": true,
+  "seconds": 6.4
+ },
+ "E4": {
+  "ok": true,
+  "seconds": 48.7
+ },
+ "E5": {
+  "ok": true,
+  "seconds": 1.2
+ },
+ "E6": {
+  "ok": true,
+  "seconds": 18.2
+ },
+ "E7": {
+  "ok": true,
+  "seconds": 13.1
+ },
+ "E8": {
+  "ok": true,
+  "seconds": 9.3
+ },
+ "E9": {
+  "ok": true,
+  "seconds": 1.5
+ },
+ "E10": {
+  "ok": true,
+  "seconds": 0.1
+ }
+}

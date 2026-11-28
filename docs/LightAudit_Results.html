@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>LightAudit Results</title>
+<style>
+  @page { size: A4; margin: 15mm 14mm; }
+  body { font: 10.3pt/1.48 "Segoe UI", Arial, sans-serif; color: #1b1f24; }
+  h1 { font-size: 23pt; margin: 0 0 1mm; }
+  h2 { font-size: 14.5pt; margin: 7mm 0 2mm; padding-bottom: 1mm; border-bottom: 1.5px solid #d0d5db; break-after: avoid; }
+  h3 { font-size: 11.3pt; margin: 4mm 0 1mm; break-after: avoid; }
+  p, li { margin: 0 0 1.5mm; }
+  .sub { color: #56606b; font-size: 10.5pt; margin-bottom: 4mm; }
+  code, pre { font-family: Consolas, monospace; font-size: 9pt; }
+  pre { background: #f3f5f7; border: 1px solid #dde1e6; border-radius: 4px; padding: 2.5mm 3mm; white-space: pre-wrap; break-inside: avoid; }
+  code { background: #f3f5f7; padding: 0 2px; border-radius: 2px; }
+  table { border-collapse: collapse; width: 100%; margin: 2mm 0 3mm; font-size: 9.4pt; break-inside: avoid; }
+  th, td { border: 1px solid #d0d5db; padding: 1.2mm 1.8mm; text-align: left; vertical-align: top; }
+  th { background: #eef1f4; }
+  td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  figure { margin: 3mm 0 4mm; break-inside: avoid; }
+  figure img { width: 100%; border: 1px solid #c9ced4; }
+  figcaption { font-size: 8.9pt; color: #56606b; margin-top: 1mm; }
+  .note { background: #fff6e5; border-left: 4px solid #e0a030; padding: 2mm 3mm; margin: 3mm 0; break-inside: avoid; }
+  .good { background: #eaf6ee; border-left: 4px solid #2e8b4a; padding: 2mm 3mm; margin: 3mm 0; break-inside: avoid; }
+  .bad { color: #b3261e; font-weight: 600; } .ok { color: #1a7f37; font-weight: 600; } .mid { color: #9a6700; font-weight: 600; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+</style></head><body>
+
+<h1>LightAudit: what works and what does not</h1>
+<div class="sub">Results report &middot; 15 November 2026 (updated: two-sun check, colour-matching-resistant dent check) &middot; https://github.com/Barath-BDK/LightAudit<br>
+Every number below was produced by code in the repository. Sample sizes are given because several of them are small.</div>
+
+<div class="good"><b>Headline.</b> The tool now has one capability that is measured to work on <i>real photographs</i>:
+checking a marked area of an object (the damage-photo case). On held-out real objects it raises a false alarm on
+5% of clean images and catches 45% of areas pasted from a differently lit photo, 57% when the lighting differs by
+80&deg; or more, and still 32% after the forger matches the area's colour and brightness.</div>
+<div class="note"><b>And one that does not.</b> Deciding whether a whole object was pasted into a scene from another
+photo does not work on real photos (detection at chance level on real indoor scenes, false alarms on 4 of 6 outdoor
+photos). On synthetic scenes it works moderately, and a re-shaded fake defeats it.</div>
+
+<h2>1. Scorecard</h2>
+<table>
+<tr><th>Capability</th><th>Data</th><th>Result</th><th>Verdict</th></tr>
+<tr><td>Dent / marked-area check</td><td>Real objects, held out (400 clean, 400 spliced)</td><td>5.2% false alarms, 45% caught; 57% at &ge;80&deg;</td><td class="ok">works</td></tr>
+<tr><td>Dent / marked-area check, strict setting</td><td>same</td><td>2.2% false alarms, 34% caught; 51% at &ge;80&deg;</td><td class="ok">works</td></tr>
+<tr><td>Dent check after colour matching, real</td><td>400 real splices</td><td>32% caught at 5.2% false alarms (previous version: 20%)</td><td class="mid">partly</td></tr>
+<tr><td>Dent check, other half of the objects as test</td><td>400 clean, 400 spliced</td><td>10% false alarms, 52% caught, 33% after colour matching</td><td class="mid">threshold transfers unevenly</td></tr>
+<tr><td>Dent check on synthetic scenes</td><td>8 pasted dents, 15 clean</td><td>5 of 8 caught (62%); 4 of 15 false alarms (27%)</td><td class="mid">partly</td></tr>
+<tr><td>Dent check after a re-shade attack</td><td>8 synthetic</td><td>6 of 8 still caught (75%)</td><td class="ok">holds</td></tr>
+<tr><td>Dent check after colour matching, synthetic</td><td>8 synthetic</td><td>0 of 8 caught</td><td class="bad">defeated</td></tr>
+<tr><td>Abstaining under overcast light</td><td>5 synthetic scenes</td><td>4 of 5 return INSUFFICIENT (was 0 of 5)</td><td class="ok">works</td></tr>
+<tr><td>Clean sunny scenes left alone</td><td>5 synthetic</td><td>0 of 5 flagged</td><td class="ok">works</td></tr>
+<tr><td>Whole object pasted, synthetic, 90&deg;</td><td>5 scenes / 8 scenes</td><td>4 of 5 and 6 of 8 caught; AUC 0.65 over all angles &ge;30&deg; (n=15)</td><td class="mid">partly</td></tr>
+<tr><td>Whole object pasted, then re-shaded</td><td>8 synthetic cars</td><td>0 of 8 caught</td><td class="bad">defeated</td></tr>
+<tr><td>Whole object pasted, real indoor scenes</td><td>6 scenes, 150 clean, ~1,400 simulated splices</td><td>AUC 0.49&ndash;0.59 (0.64 at &ge;90&deg;)</td><td class="bad">does not work</td></tr>
+<tr><td>Unedited outdoor photos</td><td>6 photos</td><td>4 of 6 wrongly flagged</td><td class="bad">does not work</td></tr>
+<tr><td>Two-sun scenes recognised</td><td>5 synthetic</td><td>3 of 5 CONFLICT, 2 of 5 abstain, none called consistent (before: 3 of 5 called consistent)</td><td class="ok">works</td></tr>
+<tr><td>Low-resolution images</td><td>5 synthetic</td><td>1 of 5 splices caught, 3 of 5 not decided</td><td class="bad">weak</td></tr>
+<tr><td>Viewer, server, upload, tests</td><td>62 Python tests, 470 browser-parity checks</td><td>all pass</td><td class="ok">works</td></tr>
+</table>
+<p>AUC: 0.5 is chance, 1.0 is perfect. "Caught" means the verdict is SUSPICIOUS at the calibrated alert level.</p>
+
+<h2>2. The capability that works on real photos</h2>
+<h3>What it does</h3>
+<p>You mark an area of an object (for example a dent on a car door). The tool asks: is this area lit like the
+surface around it? It fits one shading model (light direction, brightness, ambient) to the surrounding surface and
+runs two tests on the marked area. <b>Material test:</b> that same model must predict the area's brightness.
+<b>Light test:</b> the area must follow the same light direction, with its own brightness level, so matching the
+colour or brightness of a pasted area cannot hide it. Painted patterns are removed first with Retinex, with one
+rule added: a brightness step in a 3-pixel band around the boundary of the marked area is never treated as paint.
+Without that rule Retinex explains a pasted area's brightness as paint and hides it.</p>
+
+<h3>Real-photo test (MIT Intrinsic Images: 20 real objects, 10 lamp positions each)</h3>
+<p>Ten objects calibrate the alert level, the other ten are the test. A splice is one part of an object taken from
+a photo of the same object under another lamp, blended at the edge, saved as 8-bit.</p>
+<table>
+<tr><th>Lighting difference</th><th>Caught at 5.2% false alarms</th><th>Caught at 2.2% false alarms</th><th>Splices</th></tr>
+<tr><td>0&ndash;25&deg;</td><td class="n">36%</td><td class="n">27%</td><td class="n">67</td></tr>
+<tr><td>25&ndash;50&deg;</td><td class="n">41%</td><td class="n">27%</td><td class="n">143</td></tr>
+<tr><td>50&ndash;80&deg;</td><td class="n">47%</td><td class="n">36%</td><td class="n">120</td></tr>
+<tr><td>80&deg; and above</td><td class="n">57%</td><td class="n">51%</td><td class="n">70</td></tr>
+<tr><th>All</th><th class="n">45%</th><th class="n">34%</th><th class="n">400</th></tr>
+</table>
+<p>By test object (false alarms / caught, at the 5.2% setting): pear 15% / 85%, cup 17% / 78%, potato 3% / 57%,
+turtle 0% / 50%, paper 3% / 45%, teabag 7% / 40%, dinosaur 5% / 25%, squirrel 0% / 25%, box 3% / 23%, frog 0% / 23%.</p>
+<p>Which pair of tests to use was decided on the same 400 clean and 400 spliced images, with and without colour
+matching of the pasted area, at matched false-alarm rates:</p>
+<table>
+<tr><th>Tests used</th><th>False alarms</th><th>Plain splices caught</th><th>Colour-matched splices caught</th></tr>
+<tr><td>Material test with and without Retinex (previous version)</td><td class="n">6.5%</td><td class="n">41%</td><td class="n">20%</td></tr>
+<tr><td><b>Material test + light test, both with Retinex (current)</b></td><td class="n">5.2%</td><td class="n">45%</td><td class="n">32%</td></tr>
+<tr><td>Current pair, calibrated on the other half of the objects</td><td class="n">10.2%</td><td class="n">52%</td><td class="n">33%</td></tr>
+<tr><td>Previous version, calibrated on the other half</td><td class="n">10.5%</td><td class="n">46%</td><td class="n">27%</td></tr>
+</table>
+<p>The last two rows show a weakness: thresholds learned on one half of the objects give 5% false alarms on the other
+half in one direction and 10&ndash;19% in the other. Ten objects are too few to calibrate reliably.</p>
+<p>How the method got there, on the same data with hard-edged splices (AUC):</p>
+<table>
+<tr><th>Variant</th><th>AUC</th></tr>
+<tr><td>Compare light directions of the parts</td><td class="n">0.59&ndash;0.65</td></tr>
+<tr><td>Shared shading model, no paint removal</td><td class="n">0.74</td></tr>
+<tr><td>Shared model + Retinex on the composite</td><td class="n">0.66</td></tr>
+<tr><td>Shared model + boundary-guarded Retinex</td><td class="n">0.86 (0.91 at &ge;80&deg;)</td></tr>
+<tr><td>Shared model + the true colour map (reference)</td><td class="n">0.84</td></tr>
+</table>
+
+<h3>Examples (real photographs in the viewer)</h3>
+<div class="two">
+<figure><img src="figures/viewer_real_pear_spliced.png"><figcaption>Works. Real pear; the marked area was taken from a photo under another lamp. Verdict SUSPICIOUS, score 2.2 times the alert level.</figcaption></figure>
+<figure><img src="figures/viewer_real_pear_clean.png"><figcaption>Works. The same pear, unedited. Verdict CONSISTENT.</figcaption></figure>
+<figure><img src="figures/viewer_real_cup_spliced.png"><figcaption>Works. Real cup with a pasted area: SUSPICIOUS, 1.4 times the alert level.</figcaption></figure>
+<figure><img src="figures/viewer_real_turtle_missed.png"><figcaption>Miss. Real turtle with a pasted area: score 0.5 of the alert level, not flagged.</figcaption></figure>
+</div>
+<figure><img src="figures/viewer_real_potato_falsealarm.png"><figcaption>False alarm. Real potato, unedited, flagged at 2.1 times the alert level.</figcaption></figure>
+<p>Six real demo pairs are in the gallery (<code>real_mit_*</code>): 5 of 6 clean images are left alone; of the 6
+spliced ones 3 are flagged (cup, pear, frog), 1 returns CONFLICT and 2 are missed (turtle, box).</p>
+
+<h2>3. Synthetic scenes</h2>
+<div class="two">
+<figure><img src="figures/viewer_main.png"><figcaption>Works. Car pasted from a light 120&deg; away: SUSPICIOUS.</figcaption></figure>
+<figure><img src="figures/viewer_dent.png"><figcaption>Works. Pasted dent caught by the marked-area check.</figcaption></figure>
+<figure><img src="figures/viewer_overcast.png"><figcaption>Works. Overcast scene: the tool abstains ("the light looks diffuse").</figcaption></figure>
+<figure><img src="figures/viewer_multilight.png"><figcaption>Works. Two suns: CONFLICT, because the shadows on the ground show two darkness levels.</figcaption></figure>
+</div>
+<figure><img src="figures/viewer_attack.png"><figcaption>Attack lab. The pasted car is re-shaded to match the scene and passes.</figcaption></figure>
+
+<p><b>Two-sun check.</b> A flat surface has one orientation, so its brightness changes only through cast shadows. With one sun the
+shadows share one darkness level; with two suns each object casts two half-shadows at different levels. If too many shadow
+pixels on a large flat region sit above the darkest level, the verdict is CONFLICT. The threshold is set so that about 4% of
+one-sun calibration scenes trip it (8 of 190).</p>
+<h3>Numbers (quick evaluation: 5&ndash;15 scenes per cell, so the ranges are wide)</h3>
+<table>
+<tr><th>Measure</th><th>Result</th></tr>
+<tr><td>Light-direction error per region, exact surface directions</td><td>least squares 6&ndash;8&deg;, rank cue 22&ndash;26&deg; (median)</td></tr>
+<tr><td>Calibration: true light inside the 68% / 95% region</td><td>64% / 89% on test scenes</td></tr>
+<tr><td>Pasted car, AUC for differences &ge;30&deg; (n = 15)</td><td>0.65 (rank-cue baseline 0.57)</td></tr>
+<tr><td>Pasted car at 90&deg;, caught at 5% false alarms</td><td>60% (range 33&ndash;87%)</td></tr>
+<tr><td>Smallest difference with half of the cars caught</td><td>60&ndash;90&deg;</td></tr>
+<tr><td>Clean calibration scenes with no decision (INSUFFICIENT or CONFLICT)</td><td>19.5% of 200 (about 4% from the two-sun check, about 5% from the overcast check, by design)</td></tr>
+</table>
+<table>
+<tr><th>Attack (8 cases each)</th><th>Pasted car caught</th><th>Pasted object caught</th><th>Pasted dent caught</th></tr>
+<tr><td>None</td><td class="n">75%</td><td class="n">62%</td><td class="n">62%</td></tr>
+<tr><td>Colour matching</td><td class="n">88%</td><td class="n">71%</td><td class="n bad">0%</td></tr>
+<tr><td>Re-shade with the exact scene light</td><td class="n bad">0%</td><td class="n bad">14%</td><td class="n">75%</td></tr>
+<tr><td>Re-shade with a 20&deg; error</td><td class="n bad">0%</td><td class="n bad">14%</td><td class="n">75%</td></tr>
+<tr><td>Adaptive attack</td><td class="n bad">0%</td><td class="n bad">14%</td><td class="n">75%</td></tr>
+</table>
+<p>The two checks fail in opposite ways: re-shading defeats the whole-object check but not the dent check; colour
+matching defeats the dent check on these shallow synthetic dents (0 of 8) but only partly on real curved objects (32% still caught).</p>
+
+<h2>4. Why whole-object checks fail on real photos</h2>
+<table>
+<tr><th>Finding</th><th>Evidence</th></tr>
+<tr><td>The light estimator itself is right</td><td>With a gray ball's true shape the estimate is within 1&ndash;3&deg; of the true light in 6 real scenes</td></tr>
+<tr><td>Predicted surface directions are the weak link</td><td>On the same ball: DSINE 17&ndash;22&deg; light error in 4 scenes, 57&deg; and 82&deg; in 2; Depth Anything 11&ndash;27&deg;</td></tr>
+<tr><td>A bug made it worse, now fixed</td><td>DSINE's left-right axis was mirrored: 46&deg; error on the ball as delivered, 18&ndash;25&deg; after the fix</td></tr>
+<tr><td>Most real regions are flat</td><td>Books, tables, walls have one orientation each and an unknown colour, so they say nothing about the light</td></tr>
+<tr><td>False alarms grow with the number of regions</td><td>Score correlates 0.43 with region count; a per-region likelihood test with Holm correction brings it to 0.09 (in the benchmark, not yet in the pipeline)</td></tr>
+<tr><td>Averaging two surface models does not help</td><td>Light error on synthetic scenes: DSINE 21&deg;, average 27&deg;, Depth Anything 37&deg;</td></tr>
+</table>
+
+<h2>5. What was tried and dropped</h2>
+<ul>
+<li>The rank-based shading cue (the project's original idea): 3 times less accurate than least squares; kept only as a baseline.</li>
+<li>Silhouette cue: no gain on 60 calibration scenes; off by default.</li>
+<li>Sampling several lights per region instead of one best guess: no gain.</li>
+<li>Second-light fit for two-sun scenes: AUC 0.65&ndash;0.70, not enough. The cast-shadow test replaced it and is built in.</li>
+<li>Shared paint levels per segment: no gain over no correction.</li>
+<li>Plain Retinex and smoothed Retinex: worse than no correction on composites.</li>
+<li>The material test without Retinex as a second statistic: on real objects it mostly added false alarms; replaced by the light test.</li>
+</ul>
+
+<h2>6. How to run</h2>
+<pre>git clone https://github.com/Barath-BDK/LightAudit
+cd LightAudit
+Set-ExecutionPolicy -Scope Process Bypass
+.\setup.ps1
+.\.venv\Scripts\python.exe -m lightaudit.cli serve        # then open http://127.0.0.1:8000</pre>
+<table>
+<tr><th>What</th><th>Command (prefix with <code>.\.venv\Scripts\python.exe</code>)</th></tr>
+<tr><td>Check a marked area in your photo</td><td><code>-m lightaudit.cli audit --image photo.jpg --roi mask.png --html</code></td></tr>
+<tr><td>Real-object benchmark (downloads nothing by itself)</td><td><code>eval/mit_panel.py</code> &nbsp; (data: MIT Intrinsic Images into <code>data/mit_intrinsic/</code>)</td></tr>
+<tr><td>Real-object demos for the viewer</td><td><code>tools/make_mit_demo.py</code></td></tr>
+<tr><td>Synthetic evaluation, figures, report</td><td><code>-m lightaudit.cli eval --suite quick</code>, then <code>figures</code>, <code>report</code></td></tr>
+<tr><td>Tests</td><td><code>-m pytest</code></td></tr>
+</table>
+
+<h2>7. What to do next</h2>
+<table>
+<tr><th>#</th><th>Step</th><th>Why</th></tr>
+<tr><td>1</td><td>Test the marked-area check on real car photos with real dents, clean and edited</td><td>The real test so far uses tabletop objects; genuine damage with scratches or dirt may raise false alarms</td></tr>
+<tr><td>2</td><td>Calibrate the marked-area check on more real objects</td><td>With ten objects the false-alarm rate swings between 5% and 19% depending on which half calibrates</td></tr>
+<tr><td>3</td><td>Test the two-sun check on real photos</td><td>It needs a large flat surface; road markings or stains could look like a second shadow level</td></tr>
+<tr><td>4</td><td>Move the per-region likelihood test with Holm correction into the whole-object check</td><td>Removes the growth of false alarms with region count</td></tr>
+<tr><td>5</td><td>Run the full synthetic evaluation</td><td>Narrow the ranges; every synthetic number here is from the quick suite</td></tr>
+<tr><td>6</td><td>Present the whole-object check as "necessary, not sufficient"</td><td>It is at chance on real photos and re-shading defeats it; that is a finding to report, not to hide</td></tr>
+</table>
+<p style="margin-top:4mm;color:#56606b;font-size:9pt">Limits to keep in mind: the real-photo result is for areas of one object with a known boundary; the alert level
+for real photos was calibrated on ten tabletop objects; angles in the real test are approximate. A flag means "send
+for human review", never "this is fraud".</p>
+</body></html>

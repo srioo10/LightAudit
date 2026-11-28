@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+data/synth/
+data/cache/
+data/results/cache/
+bundles/user_*/
+.claude/
+unslop/
+blender/
+*.zip
+docs/LightAudit_Guide.html.tmp
+data/multilum/*/
+!data/multilum/scenes.json
+data/mit_intrinsic/
+graphify-out/cache/
+
+# reports stay local only
+*.pdf
+*.pptx
+docs/report/
+report/
+presentation/follow-the-sun/

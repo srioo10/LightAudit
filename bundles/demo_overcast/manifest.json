@@ -1,0 +1,872 @@
+{
+ "version": 1,
+ "name": "demo_overcast",
+ "title": "Overcast",
+ "description": "An unedited scene under mostly diffuse sky light. Synthetic scene (seed 4050), simulated normals. Audit verdict: INSUFFICIENT.",
+ "cue": "ls",
+ "image": {
+  "w": 512,
+  "h": 352,
+  "fov_deg": 60.0,
+  "source": "synthetic"
+ },
+ "ground_truth": {
+  "light_cam": [
+   0.49451,
+   0.86452,
+   0.08982
+  ],
+  "edited_region_ids": [],
+  "delta_deg": 0.0
+ },
+ "normals_backend": "noisy_gt(8)",
+ "regions_backend": "gt",
+ "calibration": {
+  "h": 14.0,
+  "T": 1.5,
+  "tau_img": 6.29431,
+  "tau_ref": 6.29431,
+  "w_min": 0.35,
+  "alpha": 0.05,
+  "eps": 0.001,
+  "w_glint": 0.5,
+  "w_contour": 0.0,
+  "min_reliable": 3,
+  "broad_consensus_frac": 0.35,
+  "soft_contrast": 0.42476,
+  "tau_panel": 1.0,
+  "shadow_levels_max": 0.28631,
+  "tau_panel_T": 1.68206,
+  "tau_panel_Tr": 5.65107,
+  "source": "calib_default.json",
+  "max_flagged": 2,
+  "max_flagged_frac": 0.2,
+  "min_spread_deg": 12.0
+ },
+ "regions": [
+  {
+   "id": 1,
+   "name": "ground",
+   "kind": "region",
+   "excluded": false,
+   "area_px": 79380,
+   "bbox": [
+    0,
+    152,
+    512,
+    352
+   ],
+   "color": "#4c78a8",
+   "n_valid": 43939,
+   "spread_deg": 15.29827,
+   "rho_max": 0.09292,
+   "sharp_area": 0.21746,
+   "mean_unc": 12.97571,
+   "weight": 0.0,
+   "reliable": false,
+   "reason": "weak directional shading (overcast/soft light?)",
+   "factors": {
+    "f_size": 1.0,
+    "f_spread": 0.48938,
+    "f_sharp": 0.56507,
+    "f_dir": 0.0,
+    "f_norm": 0.85121
+   },
+   "contrast": 0.87831,
+   "panel_z": null,
+   "shadow_mid": null,
+   "panel_T": null,
+   "panel_Tr": null,
+   "cues": [
+    "shading"
+   ],
+   "center": [
+    -0.7628,
+    0.3599,
+    -0.53722
+   ],
+   "r68_deg": 180.0,
+   "r95_deg": 180.0,
+   "g_lut": [
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.66467,
+    0.67555
+   ],
+   "sigma": 0.01534,
+   "slope": 0.01088,
+   "landscape_index": 0,
+   "cue_maps": {
+    "shading": 0
+   }
+  },
+  {
+   "id": 2,
+   "name": "car body",
+   "kind": "region",
+   "excluded": false,
+   "area_px": 11920,
+   "bbox": [
+    165,
+    133,
+    418,
+    222
+   ],
+   "color": "#f58518",
+   "n_valid": 8881,
+   "spread_deg": 68.30209,
+   "rho_max": 0.92099,
+   "sharp_area": 0.04054,
+   "mean_unc": 13.90575,
+   "weight": 0.94142,
+   "reliable": true,
+   "reason": null,
+   "factors": {
+    "f_size": 1.0,
+    "f_spread": 1.0,
+    "f_sharp": 0.91892,
+    "f_dir": 1.0,
+    "f_norm": 0.80471
+   },
+   "contrast": 0.47424,
+   "panel_z": null,
+   "shadow_mid": null,
+   "panel_T": null,
+   "panel_Tr": null,
+   "cues": [
+    "shading"
+   ],
+   "center": [
+    0.13262,
+    0.96154,
+    0.24052
+   ],
+   "r68_deg": 29.94359,
+   "r95_deg": 48.37076,
+   "g_lut": [
+    0.59134,
+    0.63092,
+    0.63092,
+    0.63565,
+    0.63993,
+    0.64442,
+    0.65108,
+    0.65176,
+    0.65579,
+    0.65743,
+    0.65743,
+    0.65743,
+    0.66642,
+    0.66819,
+    0.66819,
+    0.67509,
+    0.67509,
+    0.68532,
+    0.69164,
+    0.70095,
+    0.71423,
+    0.74494,
+    0.77026,
+    0.77026,
+    0.77359,
+    0.78982,
+    0.78982,
+    0.79264,
+    0.79264,
+    0.79264,
+    0.79264,
+    0.79264,
+    0.80174
+   ],
+   "sigma": 0.02797,
+   "slope": 0.2104,
+   "landscape_index": 1,
+   "cue_maps": {
+    "shading": 1,
+    "contour": 2
+   }
+  },
+  {
+   "id": 3,
+   "name": "car windows",
+   "kind": "region",
+   "excluded": true,
+   "area_px": 2824,
+   "bbox": [
+    212,
+    141,
+    356,
+    163
+   ],
+   "color": "#54a24b",
+   "n_valid": 0,
+   "spread_deg": 0.0,
+   "rho_max": 0.0,
+   "sharp_area": 1.0,
+   "mean_unc": 17.82996,
+   "weight": 0.0,
+   "reliable": false,
+   "reason": "glass or tyre (not a diffuse surface)",
+   "factors": null,
+   "contrast": null,
+   "panel_z": null,
+   "shadow_mid": null,
+   "panel_T": null,
+   "panel_Tr": null,
+   "cues": [
+    "shading"
+   ],
+   "center": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "r68_deg": 180.0,
+   "r95_deg": 180.0,
+   "g_lut": [
+    0.0,
+    0.03125,
+    0.0625,
+    0.09375,
+    0.125,
+    0.15625,
+    0.1875,
+    0.21875,
+    0.25,
+    0.28125,
+    0.3125,
+    0.34375,
+    0.375,
+    0.40625,
+    0.4375,
+    0.46875,
+    0.5,
+    0.53125,
+    0.5625,
+    0.59375,
+    0.625,
+    0.65625,
+    0.6875,
+    0.71875,
+    0.75,
+    0.78125,
+    0.8125,
+    0.84375,
+    0.875,
+    0.90625,
+    0.9375,
+    0.96875,
+    1.0
+   ],
+   "sigma": 0.015,
+   "slope": 1.0,
+   "landscape_index": 2,
+   "cue_maps": {
+    "shading": 3
+   }
+  },
+  {
+   "id": 4,
+   "name": "wheels",
+   "kind": "region",
+   "excluded": true,
+   "area_px": 2983,
+   "bbox": [
+    212,
+    182,
+    405,
+    237
+   ],
+   "color": "#e45756",
+   "n_valid": 0,
+   "spread_deg": 0.0,
+   "rho_max": 0.0,
+   "sharp_area": 1.0,
+   "mean_unc": 15.55265,
+   "weight": 0.0,
+   "reliable": false,
+   "reason": "glass or tyre (not a diffuse surface)",
+   "factors": null,
+   "contrast": null,
+   "panel_z": null,
+   "shadow_mid": null,
+   "panel_T": null,
+   "panel_Tr": null,
+   "cues": [
+    "shading"
+   ],
+   "center": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "r68_deg": 180.0,
+   "r95_deg": 180.0,
+   "g_lut": [
+    0.0,
+    0.03125,
+    0.0625,
+    0.09375,
+    0.125,
+    0.15625,
+    0.1875,
+    0.21875,
+    0.25,
+    0.28125,
+    0.3125,
+    0.34375,
+    0.375,
+    0.40625,
+    0.4375,
+    0.46875,
+    0.5,
+    0.53125,
+    0.5625,
+    0.59375,
+    0.625,
+    0.65625,
+    0.6875,
+    0.71875,
+    0.75,
+    0.78125,
+    0.8125,
+    0.84375,
+    0.875,
+    0.90625,
+    0.9375,
+    0.96875,
+    1.0
+   ],
+   "sigma": 0.015,
+   "slope": 1.0,
+   "landscape_index": 3,
+   "cue_maps": {
+    "shading": 4
+   }
+  },
+  {
+   "id": 5,
+   "name": "bush 1",
+   "kind": "region",
+   "excluded": true,
+   "area_px": 670,
+   "bbox": [
+    113,
+    129,
+    157,
+    188
+   ],
+   "color": "#72b7b2",
+   "n_valid": 0,
+   "spread_deg": 0.0,
+   "rho_max": 0.0,
+   "sharp_area": 1.0,
+   "mean_unc": 20.34539,
+   "weight": 0.0,
+   "reliable": false,
+   "reason": "smaller than the minimum region size",
+   "factors": null,
+   "contrast": null,
+   "panel_z": null,
+   "shadow_mid": null,
+   "panel_T": null,
+   "panel_Tr": null,
+   "cues": [
+    "shading"
+   ],
+   "center": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "r68_deg": 180.0,
+   "r95_deg": 180.0,
+   "g_lut": [
+    0.0,
+    0.03125,
+    0.0625,
+    0.09375,
+    0.125,
+    0.15625,
+    0.1875,
+    0.21875,
+    0.25,
+    0.28125,
+    0.3125,
+    0.34375,
+    0.375,
+    0.40625,
+    0.4375,
+    0.46875,
+    0.5,
+    0.53125,
+    0.5625,
+    0.59375,
+    0.625,
+    0.65625,
+    0.6875,
+    0.71875,
+    0.75,
+    0.78125,
+    0.8125,
+    0.84375,
+    0.875,
+    0.90625,
+    0.9375,
+    0.96875,
+    1.0
+   ],
+   "sigma": 0.015,
+   "slope": 1.0,
+   "landscape_index": 4,
+   "cue_maps": {
+    "shading": 5
+   }
+  },
+  {
+   "id": 6,
+   "name": "bush 2",
+   "kind": "region",
+   "excluded": false,
+   "area_px": 3407,
+   "bbox": [
+    53,
+    136,
+    148,
+    217
+   ],
+   "color": "#eeca3b",
+   "n_valid": 2167,
+   "spread_deg": 64.96439,
+   "rho_max": 0.92372,
+   "sharp_area": 0.01818,
+   "mean_unc": 12.34253,
+   "weight": 0.9682,
+   "reliable": true,
+   "reason": null,
+   "factors": {
+    "f_size": 1.0,
+    "f_spread": 1.0,
+    "f_sharp": 0.96364,
+    "f_dir": 1.0,
+    "f_norm": 0.88287
+   },
+   "contrast": 0.47362,
+   "panel_z": null,
+   "shadow_mid": null,
+   "panel_T": null,
+   "panel_Tr": null,
+   "cues": [
+    "shading"
+   ],
+   "center": [
+    0.21363,
+    0.90997,
+    0.35542
+   ],
+   "r68_deg": 32.9092,
+   "r95_deg": 52.98218,
+   "g_lut": [
+    0.51728,
+    0.52814,
+    0.52814,
+    0.52814,
+    0.52814,
+    0.54868,
+    0.56064,
+    0.56604,
+    0.5688,
+    0.57585,
+    0.57652,
+    0.57652,
+    0.57652,
+    0.57652,
+    0.57652,
+    0.57652,
+    0.57652,
+    0.57652,
+    0.57652,
+    0.57652,
+    0.57652,
+    0.58654,
+    0.60288,
+    0.61035,
+    0.61554,
+    0.61944,
+    0.62445,
+    0.62877,
+    0.64082,
+    0.65861,
+    0.66332,
+    0.68531,
+    0.69709
+   ],
+   "sigma": 0.04157,
+   "slope": 0.1798,
+   "landscape_index": 5,
+   "cue_maps": {
+    "shading": 6,
+    "contour": 7
+   }
+  },
+  {
+   "id": 7,
+   "name": "pole 3",
+   "kind": "region",
+   "excluded": false,
+   "area_px": 6534,
+   "bbox": [
+    74,
+    70,
+    117,
+    250
+   ],
+   "color": "#b279a2",
+   "n_valid": 4765,
+   "spread_deg": 53.57743,
+   "rho_max": 0.85589,
+   "sharp_area": 0.07449,
+   "mean_unc": 15.1551,
+   "weight": 0.91222,
+   "reliable": true,
+   "reason": null,
+   "factors": {
+    "f_size": 1.0,
+    "f_spread": 1.0,
+    "f_sharp": 0.85102,
+    "f_dir": 1.0,
+    "f_norm": 0.74224
+   },
+   "contrast": 0.83699,
+   "panel_z": null,
+   "shadow_mid": null,
+   "panel_T": null,
+   "panel_Tr": null,
+   "cues": [
+    "shading"
+   ],
+   "center": [
+    0.98907,
+    0.12804,
+    0.07315
+   ],
+   "r68_deg": 30.08596,
+   "r95_deg": 48.60011,
+   "g_lut": [
+    0.54423,
+    0.54611,
+    0.54675,
+    0.54675,
+    0.54675,
+    0.54896,
+    0.54896,
+    0.55329,
+    0.55362,
+    0.55554,
+    0.55789,
+    0.55789,
+    0.56357,
+    0.56662,
+    0.5675,
+    0.56984,
+    0.57166,
+    0.57166,
+    0.57426,
+    0.57426,
+    0.57426,
+    0.57426,
+    0.57626,
+    0.57626,
+    0.57626,
+    0.57626,
+    0.57626,
+    0.57626,
+    0.57626,
+    0.57626,
+    0.57626,
+    0.57626,
+    0.57626
+   ],
+   "sigma": 0.015,
+   "slope": 0.03202,
+   "landscape_index": 6,
+   "cue_maps": {
+    "shading": 8
+   }
+  }
+ ],
+ "fusion": {
+  "verdict": "INSUFFICIENT",
+  "reason": "the light looks diffuse (overcast, or everything in shade): shading carries no direction",
+  "S_img": 5.26725,
+  "n_reliable": 3,
+  "top_region": 7,
+  "flagged": [],
+  "consensus": {
+   "dir": [
+    0.52641,
+    0.81758,
+    0.23334
+   ],
+   "az_deg": 66.09375,
+   "el_deg": 54.84375,
+   "r68_deg": 36.95125,
+   "r95_deg": 71.37226,
+   "frac95": 0.0807
+  },
+  "per_region": [
+   {
+    "id": 1,
+    "shortfall": -0.001,
+    "angle_deg": 103.45327,
+    "flagged": false
+   },
+   {
+    "id": 2,
+    "shortfall": 1.95111,
+    "angle_deg": 38.69046,
+    "flagged": false
+   },
+   {
+    "id": 3,
+    "shortfall": null,
+    "angle_deg": null,
+    "flagged": false
+   },
+   {
+    "id": 4,
+    "shortfall": null,
+    "angle_deg": null,
+    "flagged": false
+   },
+   {
+    "id": 5,
+    "shortfall": null,
+    "angle_deg": null,
+    "flagged": false
+   },
+   {
+    "id": 6,
+    "shortfall": 0.85076,
+    "angle_deg": 31.07813,
+    "flagged": false
+   },
+   {
+    "id": 7,
+    "shortfall": 5.26725,
+    "angle_deg": 72.36096,
+    "flagged": false
+   }
+  ],
+  "soft_light": {
+   "contrast": 0.47424,
+   "threshold": 0.42476,
+   "abstain": true
+  },
+  "shadow_levels": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "text": "Not enough usable lighting evidence: the light looks diffuse (overcast, or everything in shade): shading carries no direction (1 region(s): weak directional shading (overcast/soft light?)). Try a photo outdoors in direct light with several objects visible."
+ },
+ "baseline_ls": {
+  "present": true,
+  "cue": "rank",
+  "fusion": {
+   "verdict": "INSUFFICIENT",
+   "reason": "the light looks diffuse (overcast, or everything in shade): shading carries no direction",
+   "S_img": 4.61607,
+   "n_reliable": 3,
+   "top_region": 7,
+   "flagged": [],
+   "consensus": {
+    "dir": [
+     0.54675,
+     0.81758,
+     0.18062
+    ],
+    "az_deg": 71.71875,
+    "el_deg": 54.84375,
+    "r68_deg": 38.01521,
+    "r95_deg": 70.3072,
+    "frac95": 0.08827
+   },
+   "per_region": [
+    {
+     "id": 1,
+     "shortfall": -0.001,
+     "angle_deg": 116.53786,
+     "flagged": false
+    },
+    {
+     "id": 2,
+     "shortfall": 1.32588,
+     "angle_deg": 35.79328,
+     "flagged": false
+    },
+    {
+     "id": 3,
+     "shortfall": null,
+     "angle_deg": null,
+     "flagged": false
+    },
+    {
+     "id": 4,
+     "shortfall": null,
+     "angle_deg": null,
+     "flagged": false
+    },
+    {
+     "id": 5,
+     "shortfall": null,
+     "angle_deg": null,
+     "flagged": false
+    },
+    {
+     "id": 6,
+     "shortfall": 0.95545,
+     "angle_deg": 35.42879,
+     "flagged": false
+    },
+    {
+     "id": 7,
+     "shortfall": 4.61607,
+     "angle_deg": 72.44273,
+     "flagged": false
+    }
+   ],
+   "soft_light": {
+    "contrast": 0.47424,
+    "threshold": 0.42476,
+    "abstain": true
+   },
+   "shadow_levels": {
+    "value": null,
+    "threshold": 0.28631,
+    "conflict": false
+   },
+   "panel_flagged": [],
+   "text": "Not enough usable lighting evidence: the light looks diffuse (overcast, or everything in shade): shading carries no direction (1 region(s): weak directional shading (overcast/soft light?)). Try a photo outdoors in direct light with several objects visible."
+  },
+  "regions": [
+   {
+    "id": 1,
+    "center": [
+     -0.81144,
+     0.12241,
+     -0.57148
+    ],
+    "r68_deg": 180.0,
+    "r95_deg": 180.0,
+    "weight": 0.0,
+    "reliable": false
+   },
+   {
+    "id": 2,
+    "center": [
+     0.16009,
+     0.95354,
+     0.2552
+    ],
+    "r68_deg": 33.71831,
+    "r95_deg": 53.84656,
+    "weight": 0.9376,
+    "reliable": true
+   },
+   {
+    "id": 3,
+    "center": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "r68_deg": 180.0,
+    "r95_deg": 180.0,
+    "weight": 0.0,
+    "reliable": false
+   },
+   {
+    "id": 4,
+    "center": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "r68_deg": 180.0,
+    "r95_deg": 180.0,
+    "weight": 0.0,
+    "reliable": false
+   },
+   {
+    "id": 5,
+    "center": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "r68_deg": 180.0,
+    "r95_deg": 180.0,
+    "weight": 0.0,
+    "reliable": false
+   },
+   {
+    "id": 6,
+    "center": [
+     0.20421,
+     0.92925,
+     0.30787
+    ],
+    "r68_deg": 35.88378,
+    "r95_deg": 57.13361,
+    "weight": 0.96787,
+    "reliable": true
+   },
+   {
+    "id": 7,
+    "center": [
+     0.99108,
+     0.13317,
+     0.00511
+    ],
+    "r68_deg": 32.63968,
+    "r95_deg": 52.25636,
+    "weight": 0.89722,
+    "reliable": true
+   }
+  ]
+ },
+ "attacks": [],
+ "backends_log": [],
+ "created": "2026-11-15T03:56:05+00:00"
+}

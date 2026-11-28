@@ -1,0 +1,879 @@
+{
+ "version": 1,
+ "name": "demo_consistent",
+ "title": "Clean sunny scene",
+ "description": "An unedited sunny scene. Synthetic scene (seed 4000), simulated normals. Audit verdict: CONSISTENT.",
+ "cue": "ls",
+ "image": {
+  "w": 512,
+  "h": 352,
+  "fov_deg": 60.0,
+  "source": "synthetic"
+ },
+ "ground_truth": {
+  "light_cam": [
+   -0.32774,
+   0.87176,
+   0.36418
+  ],
+  "edited_region_ids": [],
+  "delta_deg": 0.0
+ },
+ "normals_backend": "noisy_gt(8)",
+ "regions_backend": "gt",
+ "calibration": {
+  "h": 14.0,
+  "T": 1.5,
+  "tau_img": 6.29431,
+  "tau_ref": 6.29431,
+  "w_min": 0.35,
+  "alpha": 0.05,
+  "eps": 0.001,
+  "w_glint": 0.5,
+  "w_contour": 0.0,
+  "min_reliable": 3,
+  "broad_consensus_frac": 0.35,
+  "soft_contrast": 0.42476,
+  "tau_panel": 1.0,
+  "shadow_levels_max": 0.28631,
+  "tau_panel_T": 1.68206,
+  "tau_panel_Tr": 5.65107,
+  "source": "calib_default.json",
+  "max_flagged": 2,
+  "max_flagged_frac": 0.2,
+  "min_spread_deg": 12.0
+ },
+ "regions": [
+  {
+   "id": 1,
+   "name": "ground",
+   "kind": "region",
+   "excluded": false,
+   "area_px": 89393,
+   "bbox": [
+    0,
+    127,
+    512,
+    352
+   ],
+   "color": "#4c78a8",
+   "n_valid": 69088,
+   "spread_deg": 15.04111,
+   "rho_max": 0.0677,
+   "sharp_area": 0.17155,
+   "mean_unc": 13.29022,
+   "weight": 0.0,
+   "reliable": false,
+   "reason": "weak directional shading (overcast/soft light?)",
+   "factors": {
+    "f_size": 1.0,
+    "f_spread": 0.47585,
+    "f_sharp": 0.6569,
+    "f_dir": 0.0,
+    "f_norm": 0.83549
+   },
+   "contrast": 0.87305,
+   "panel_z": null,
+   "shadow_mid": 0.04349,
+   "panel_T": null,
+   "panel_Tr": null,
+   "cues": [
+    "shading"
+   ],
+   "center": [
+    0.68435,
+    0.12241,
+    -0.7188
+   ],
+   "r68_deg": 180.0,
+   "r95_deg": 180.0,
+   "g_lut": [
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79337,
+    0.79582,
+    0.83124
+   ],
+   "sigma": 0.02039,
+   "slope": 0.03787,
+   "landscape_index": 0,
+   "cue_maps": {
+    "shading": 0
+   }
+  },
+  {
+   "id": 2,
+   "name": "car body",
+   "kind": "region",
+   "excluded": false,
+   "area_px": 15994,
+   "bbox": [
+    80,
+    107,
+    349,
+    222
+   ],
+   "color": "#f58518",
+   "n_valid": 11125,
+   "spread_deg": 71.80674,
+   "rho_max": 0.89669,
+   "sharp_area": 0.02186,
+   "mean_unc": 13.76892,
+   "weight": 0.95056,
+   "reliable": true,
+   "reason": null,
+   "factors": {
+    "f_size": 1.0,
+    "f_spread": 1.0,
+    "f_sharp": 0.95629,
+    "f_dir": 1.0,
+    "f_norm": 0.81155
+   },
+   "contrast": 0.11771,
+   "panel_z": null,
+   "shadow_mid": null,
+   "panel_T": null,
+   "panel_Tr": null,
+   "cues": [
+    "shading"
+   ],
+   "center": [
+    -0.32295,
+    0.84722,
+    0.42181
+   ],
+   "r68_deg": 27.27313,
+   "r95_deg": 44.17208,
+   "g_lut": [
+    0.37257,
+    0.399,
+    0.42527,
+    0.42775,
+    0.43867,
+    0.47013,
+    0.58442,
+    0.65548,
+    0.65548,
+    0.66767,
+    0.66767,
+    0.67553,
+    0.67553,
+    0.69073,
+    0.73963,
+    0.76273,
+    0.76273,
+    0.7784,
+    0.784,
+    0.784,
+    0.80008,
+    0.80008,
+    0.80008,
+    0.80008,
+    0.83691,
+    0.83691,
+    0.83691,
+    0.83691,
+    0.83691,
+    0.83691,
+    0.87429,
+    0.88523,
+    0.9204
+   ],
+   "sigma": 0.04794,
+   "slope": 0.54783,
+   "landscape_index": 1,
+   "cue_maps": {
+    "shading": 1,
+    "contour": 2
+   }
+  },
+  {
+   "id": 3,
+   "name": "car windows",
+   "kind": "region",
+   "excluded": true,
+   "area_px": 3842,
+   "bbox": [
+    138,
+    115,
+    303,
+    144
+   ],
+   "color": "#54a24b",
+   "n_valid": 0,
+   "spread_deg": 0.0,
+   "rho_max": 0.0,
+   "sharp_area": 1.0,
+   "mean_unc": 14.78873,
+   "weight": 0.0,
+   "reliable": false,
+   "reason": "glass or tyre (not a diffuse surface)",
+   "factors": null,
+   "contrast": null,
+   "panel_z": null,
+   "shadow_mid": null,
+   "panel_T": null,
+   "panel_Tr": null,
+   "cues": [
+    "shading"
+   ],
+   "center": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "r68_deg": 180.0,
+   "r95_deg": 180.0,
+   "g_lut": [
+    0.0,
+    0.03125,
+    0.0625,
+    0.09375,
+    0.125,
+    0.15625,
+    0.1875,
+    0.21875,
+    0.25,
+    0.28125,
+    0.3125,
+    0.34375,
+    0.375,
+    0.40625,
+    0.4375,
+    0.46875,
+    0.5,
+    0.53125,
+    0.5625,
+    0.59375,
+    0.625,
+    0.65625,
+    0.6875,
+    0.71875,
+    0.75,
+    0.78125,
+    0.8125,
+    0.84375,
+    0.875,
+    0.90625,
+    0.9375,
+    0.96875,
+    1.0
+   ],
+   "sigma": 0.015,
+   "slope": 1.0,
+   "landscape_index": 2,
+   "cue_maps": {
+    "shading": 3
+   }
+  },
+  {
+   "id": 4,
+   "name": "wheels",
+   "kind": "region",
+   "excluded": true,
+   "area_px": 3162,
+   "bbox": [
+    114,
+    157,
+    342,
+    236
+   ],
+   "color": "#e45756",
+   "n_valid": 0,
+   "spread_deg": 0.0,
+   "rho_max": 0.0,
+   "sharp_area": 1.0,
+   "mean_unc": 13.92148,
+   "weight": 0.0,
+   "reliable": false,
+   "reason": "glass or tyre (not a diffuse surface)",
+   "factors": null,
+   "contrast": null,
+   "panel_z": null,
+   "shadow_mid": null,
+   "panel_T": null,
+   "panel_Tr": null,
+   "cues": [
+    "shading"
+   ],
+   "center": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "r68_deg": 180.0,
+   "r95_deg": 180.0,
+   "g_lut": [
+    0.0,
+    0.03125,
+    0.0625,
+    0.09375,
+    0.125,
+    0.15625,
+    0.1875,
+    0.21875,
+    0.25,
+    0.28125,
+    0.3125,
+    0.34375,
+    0.375,
+    0.40625,
+    0.4375,
+    0.46875,
+    0.5,
+    0.53125,
+    0.5625,
+    0.59375,
+    0.625,
+    0.65625,
+    0.6875,
+    0.71875,
+    0.75,
+    0.78125,
+    0.8125,
+    0.84375,
+    0.875,
+    0.90625,
+    0.9375,
+    0.96875,
+    1.0
+   ],
+   "sigma": 0.015,
+   "slope": 1.0,
+   "landscape_index": 3,
+   "cue_maps": {
+    "shading": 4
+   }
+  },
+  {
+   "id": 5,
+   "name": "bush 1",
+   "kind": "region",
+   "excluded": false,
+   "area_px": 2218,
+   "bbox": [
+    394,
+    98,
+    484,
+    160
+   ],
+   "color": "#72b7b2",
+   "n_valid": 1028,
+   "spread_deg": 53.8332,
+   "rho_max": 0.93819,
+   "sharp_area": 0.01919,
+   "mean_unc": 16.71804,
+   "weight": 0.91421,
+   "reliable": true,
+   "reason": null,
+   "factors": {
+    "f_size": 1.0,
+    "f_spread": 1.0,
+    "f_sharp": 0.96161,
+    "f_dir": 1.0,
+    "f_norm": 0.6641
+   },
+   "contrast": 0.29837,
+   "panel_z": null,
+   "shadow_mid": null,
+   "panel_T": null,
+   "panel_Tr": null,
+   "cues": [
+    "shading"
+   ],
+   "center": [
+    -0.20776,
+    0.94584,
+    0.24946
+   ],
+   "r68_deg": 35.41937,
+   "r95_deg": 56.94504,
+   "g_lut": [
+    0.32856,
+    0.42104,
+    0.44951,
+    0.44951,
+    0.44951,
+    0.47515,
+    0.48096,
+    0.49766,
+    0.51372,
+    0.53338,
+    0.54425,
+    0.55883,
+    0.57614,
+    0.57633,
+    0.58809,
+    0.62577,
+    0.64278,
+    0.66,
+    0.66,
+    0.66343,
+    0.67788,
+    0.68235,
+    0.6954,
+    0.6954,
+    0.69997,
+    0.69997,
+    0.69997,
+    0.70449,
+    0.71502,
+    0.7229,
+    0.74063,
+    0.75194,
+    0.76881
+   ],
+   "sigma": 0.02863,
+   "slope": 0.44024,
+   "landscape_index": 4,
+   "cue_maps": {
+    "shading": 5,
+    "contour": 6
+   }
+  },
+  {
+   "id": 6,
+   "name": "sphere 2",
+   "kind": "region",
+   "excluded": false,
+   "area_px": 3965,
+   "bbox": [
+    402,
+    120,
+    476,
+    189
+   ],
+   "color": "#eeca3b",
+   "n_valid": 3105,
+   "spread_deg": 59.26747,
+   "rho_max": 0.97227,
+   "sharp_area": 0.02393,
+   "mean_unc": 14.52597,
+   "weight": 0.94071,
+   "reliable": true,
+   "reason": null,
+   "factors": {
+    "f_size": 1.0,
+    "f_spread": 1.0,
+    "f_sharp": 0.95214,
+    "f_dir": 1.0,
+    "f_norm": 0.7737
+   },
+   "contrast": 0.09387,
+   "panel_z": null,
+   "shadow_mid": null,
+   "panel_T": null,
+   "panel_Tr": null,
+   "cues": [
+    "shading"
+   ],
+   "center": [
+    -0.33729,
+    0.84968,
+    0.4053
+   ],
+   "r68_deg": 29.20727,
+   "r95_deg": 47.23922,
+   "g_lut": [
+    0.34056,
+    0.44889,
+    0.44889,
+    0.48849,
+    0.48849,
+    0.52754,
+    0.54726,
+    0.58944,
+    0.58944,
+    0.61234,
+    0.61953,
+    0.66791,
+    0.67637,
+    0.6898,
+    0.71505,
+    0.72275,
+    0.739,
+    0.75951,
+    0.78237,
+    0.78714,
+    0.79421,
+    0.80049,
+    0.81893,
+    0.81893,
+    0.84064,
+    0.84916,
+    0.86445,
+    0.88519,
+    0.8876,
+    0.90419,
+    0.9195,
+    0.92439,
+    0.92802
+   ],
+   "sigma": 0.0375,
+   "slope": 0.58746,
+   "landscape_index": 5,
+   "cue_maps": {
+    "shading": 7,
+    "contour": 8
+   }
+  },
+  {
+   "id": 7,
+   "name": "building",
+   "kind": "region",
+   "excluded": false,
+   "area_px": 28715,
+   "bbox": [
+    230,
+    13,
+    512,
+    141
+   ],
+   "color": "#b279a2",
+   "n_valid": 23383,
+   "spread_deg": 15.57751,
+   "rho_max": 0.04567,
+   "sharp_area": 0.68998,
+   "mean_unc": 15.58575,
+   "weight": 0.0,
+   "reliable": false,
+   "reason": "light direction poorly constrained",
+   "factors": {
+    "f_size": 1.0,
+    "f_spread": 0.50408,
+    "f_sharp": 0.0,
+    "f_dir": 0.0,
+    "f_norm": 0.72071
+   },
+   "contrast": 0.92471,
+   "panel_z": null,
+   "shadow_mid": null,
+   "panel_T": null,
+   "panel_Tr": null,
+   "cues": [
+    "shading"
+   ],
+   "center": [
+    -0.12149,
+    -0.12241,
+    0.98502
+   ],
+   "r68_deg": 180.0,
+   "r95_deg": 180.0,
+   "g_lut": [
+    0.66651,
+    0.66651,
+    0.66651,
+    0.66734,
+    0.66734,
+    0.66779,
+    0.66779,
+    0.66779,
+    0.66779,
+    0.66854,
+    0.66854,
+    0.66854,
+    0.66854,
+    0.66854,
+    0.66854,
+    0.66854,
+    0.66854,
+    0.66854,
+    0.67272,
+    0.67272,
+    0.67272,
+    0.67272,
+    0.67272,
+    0.67272,
+    0.67272,
+    0.67272,
+    0.67272,
+    0.67272,
+    0.67272,
+    0.67272,
+    0.67272,
+    0.67272,
+    0.67272
+   ],
+   "sigma": 0.015,
+   "slope": 0.0062,
+   "landscape_index": 6,
+   "cue_maps": {
+    "shading": 9
+   }
+  }
+ ],
+ "fusion": {
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 0.18628,
+  "n_reliable": 3,
+  "top_region": 5,
+  "flagged": [],
+  "consensus": {
+   "dir": [
+    -0.30325,
+    0.87009,
+    0.38857
+   ],
+   "az_deg": -37.96875,
+   "el_deg": 60.46875,
+   "r68_deg": 30.64192,
+   "r95_deg": 51.56854,
+   "frac95": 0.06555
+  },
+  "per_region": [
+   {
+    "id": 1,
+    "shortfall": -0.001,
+    "angle_deg": 112.35401,
+    "flagged": false
+   },
+   {
+    "id": 2,
+    "shortfall": 0.04014,
+    "angle_deg": 5.37702,
+    "flagged": false
+   },
+   {
+    "id": 3,
+    "shortfall": null,
+    "angle_deg": null,
+    "flagged": false
+   },
+   {
+    "id": 4,
+    "shortfall": null,
+    "angle_deg": null,
+    "flagged": false
+   },
+   {
+    "id": 5,
+    "shortfall": 0.18628,
+    "angle_deg": 13.42139,
+    "flagged": false
+   },
+   {
+    "id": 6,
+    "shortfall": 0.03092,
+    "angle_deg": 5.17852,
+    "flagged": false
+   },
+   {
+    "id": 7,
+    "shortfall": -0.001,
+    "angle_deg": 71.75467,
+    "flagged": false
+   }
+  ],
+  "soft_light": {
+   "contrast": 0.11771,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow_levels": {
+   "value": 0.04349,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "text": "3 regions agree on one light direction (about -38\u00b0 azimuth, 60\u00b0 elevation). The largest disagreement is bush 1 at 13\u00b0 (below the alert level)."
+ },
+ "baseline_ls": {
+  "present": true,
+  "cue": "rank",
+  "fusion": {
+   "verdict": "CONSISTENT",
+   "reason": "",
+   "S_img": 0.10154,
+   "n_reliable": 3,
+   "top_region": 5,
+   "flagged": [],
+   "consensus": {
+    "dir": [
+     -0.27943,
+     0.91421,
+     0.29349
+    ],
+    "az_deg": -43.59375,
+    "el_deg": 66.09375,
+    "r68_deg": 33.29876,
+    "r95_deg": 58.09456,
+    "frac95": 0.07247
+   },
+   "per_region": [
+    {
+     "id": 1,
+     "shortfall": -0.001,
+     "angle_deg": 91.24819,
+     "flagged": false
+    },
+    {
+     "id": 2,
+     "shortfall": 0.05672,
+     "angle_deg": 6.35706,
+     "flagged": false
+    },
+    {
+     "id": 3,
+     "shortfall": null,
+     "angle_deg": null,
+     "flagged": false
+    },
+    {
+     "id": 4,
+     "shortfall": null,
+     "angle_deg": null,
+     "flagged": false
+    },
+    {
+     "id": 5,
+     "shortfall": 0.10154,
+     "angle_deg": 13.19314,
+     "flagged": false
+    },
+    {
+     "id": 6,
+     "shortfall": 0.02876,
+     "angle_deg": 4.95241,
+     "flagged": false
+    },
+    {
+     "id": 7,
+     "shortfall": -0.001,
+     "angle_deg": 77.81107,
+     "flagged": false
+    }
+   ],
+   "soft_light": {
+    "contrast": 0.11771,
+    "threshold": 0.42476,
+    "abstain": false
+   },
+   "shadow_levels": {
+    "value": 0.04349,
+    "threshold": 0.28631,
+    "conflict": false
+   },
+   "panel_flagged": [],
+   "text": "3 regions agree on one light direction (about -44\u00b0 azimuth, 66\u00b0 elevation). The largest disagreement is bush 1 at 13\u00b0 (below the alert level)."
+  },
+  "regions": [
+   {
+    "id": 1,
+    "center": [
+     -0.90075,
+     -0.17096,
+     -0.39928
+    ],
+    "r68_deg": 180.0,
+    "r95_deg": 180.0,
+    "weight": 0.0,
+    "reliable": false
+   },
+   {
+    "id": 2,
+    "center": [
+     -0.32728,
+     0.89022,
+     0.31686
+    ],
+    "r68_deg": 28.415,
+    "r95_deg": 46.12127,
+    "weight": 0.94757,
+    "reliable": true
+   },
+   {
+    "id": 3,
+    "center": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "r68_deg": 180.0,
+    "r95_deg": 180.0,
+    "weight": 0.0,
+    "reliable": false
+   },
+   {
+    "id": 4,
+    "center": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "r68_deg": 180.0,
+    "r95_deg": 180.0,
+    "weight": 0.0,
+    "reliable": false
+   },
+   {
+    "id": 5,
+    "center": [
+     -0.18467,
+     0.97134,
+     0.14964
+    ],
+    "r68_deg": 41.10151,
+    "r95_deg": 65.08766,
+    "weight": 0.90993,
+    "reliable": true
+   },
+   {
+    "id": 6,
+    "center": [
+     -0.3018,
+     0.88297,
+     0.35956
+    ],
+    "r68_deg": 33.43096,
+    "r95_deg": 57.30473,
+    "weight": 0.93766,
+    "reliable": true
+   },
+   {
+    "id": 7,
+    "center": [
+     -0.12149,
+     -0.12241,
+     0.98502
+    ],
+    "r68_deg": 180.0,
+    "r95_deg": 180.0,
+    "weight": 0.0,
+    "reliable": false
+   }
+  ]
+ },
+ "attacks": [],
+ "backends_log": [],
+ "created": "2026-11-15T03:55:15+00:00"
+}
