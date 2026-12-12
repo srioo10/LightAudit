@@ -68,3 +68,14 @@ pass bar, the baseline is reported beside it.
 - Test photos are downloaded with the rest but not opened, audited or looked at after the inclusion check.
 - The test runs (baseline and fixed) happen once, after the fix is committed. Whatever comes out is reported in
   `docs/RESULT_outdoor.md` and the README, pass or fail.
+
+## Amendment 1 (13 Dec 2026, before any new photo is audited)
+
+Sun-side labelling from the contact sheets gave only 14 confident labels (10 `L`, 4 `R`) out of 79 included
+photos, too few for a splice set built only from opposite-side pairs. Changed rule: **every** photo in a split is
+a splice target. Its source is drawn (seed 2026) from a different photographer in the same split, taking
+opposite-labelled sources first when both photos have an `L`/`R` label, otherwise any source; the first source in
+that order with a usable object (same object rule as above) is used. Bar 3 (R3 caught >= 40%) applies to all
+spliced test photos; the opposite-side subset is reported separately. This makes bar 3 harder, not easier: many
+pairs will have similar light, which a lighting check cannot see. Two Commons credit strings of the same person
+(Jim.henderson, Sandor Somkuti) count as one photographer.

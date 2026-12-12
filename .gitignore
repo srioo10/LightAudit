@@ -29,3 +29,9 @@ PRODUCT.md
 PLAN.md
 report/
 HANDOVER.md
+
+# outdoor test set: only the manifest and results are committed
+data/outdoor/*
+!data/outdoor/manifest.json
+!data/outdoor/*.md
+!data/outdoor/picks.txt
