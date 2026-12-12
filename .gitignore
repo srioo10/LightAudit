@@ -6,6 +6,7 @@ data/synth/
 data/cache/
 data/results/cache/
 bundles/user_*/
+data/uploads/
 .claude/
 unslop/
 blender/
