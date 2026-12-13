@@ -49,6 +49,8 @@ The fix (sky kept out of the vote, a shadow test that misread textured ground sw
 for noisy real normals) stops the false alarms. It fails the test anyway: spliced photos are flagged no more often
 than unedited ones, before or after. The old 82% "caught" was noise; it flagged 92% of the same photos unedited.
 
+![Viewer on two outdoor photos: an unedited street car (observed, relit, residual), then a car-park photo with a pasted car that it misses](docs/outdoor_viewer.gif)
+
 ## Tests
 
 ```bash
