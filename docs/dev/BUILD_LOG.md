@@ -3,6 +3,16 @@
 Status of the LightAudit build against `BUILD_SPEC.md`. Everything below was actually run on this laptop
 (Windows 11, Python 3.11.4, CPU only) unless it says otherwise.
 
+## Update 12 (13 Dec 2026): pre-registered outdoor test, fails
+
+79 Wikimedia photos split by photographer, 79 splices (`docs/PREREG_outdoor.md`, `tools/outdoor_set.py`,
+`eval/outdoor_run.py`). Root causes of the outdoor false alarms, found on the calibration half: the shadow-levels
+test reads textured ground as several lights, blue sky and cloud voted as surfaces, region estimates too narrow
+for predicted normals, panel thresholds from indoor objects. Fixed for real photos (`calib_real_outdoor.json`,
+sky rule in `regions.auto_exclude`). Test half: whole-photo false alarms 76.9% -> 0.0%, marked-area false alarms
+92.3% -> 12.8%, splices caught 82.1% -> 12.8%. Fails bars 2 and 3. Details: `docs/RESULT_outdoor.md`. Ran on
+Linux, Python 3.12, CPU only. Tests: 72 pytest + parity 506.
+
 ## Update 11 (27 Nov 2026): learned intrinsic decomposition is worse than guarded Retinex; report and decks
 
 - `residual.learned_albedo` (Careaga & Aksoy, package `intrinsic`, grayscale stage, 512 px working size) and

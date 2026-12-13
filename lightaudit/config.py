@@ -163,6 +163,6 @@ def real_panel(cfg: Config) -> Config:
     o = json.loads(CALIB_REAL_OUTDOOR.read_text())
     # outdoor photos (docs/RESULT_outdoor.md): predicted normals are far noisier than the synthetic ones the KDE
     # bandwidth was calibrated on, so region posteriors were overconfident and clean photos flagged; the
-    # several-lights shadow test assumes evenly coloured ground (real paving scored 0.73-0.88 on one-sun photos
+    # several-lights shadow test assumes evenly coloured ground (real paving scored 0.6-0.88 on one-sun photos
     # against a synthetic threshold of 0.29), so it is off (1.0 = the score's maximum)
     return replace(cfg, kde_h=float(o["kde_h"]), tau_panel=float(o["tau_panel"]), shadow_levels_max=1.0)

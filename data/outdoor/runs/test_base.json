@@ -1,0 +1,4157 @@
+[
+ {
+  "run": "R1",
+  "image": "od000",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 2.51554,
+  "tau": null,
+  "n_reliable": 5,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.2407,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.87925,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 127.4
+ },
+ {
+  "run": "R1",
+  "image": "od001",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.88934,
+  "tau": null,
+  "n_reliable": 18,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.15963,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83061,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 153.2
+ },
+ {
+  "run": "R1",
+  "image": "od005",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.2017,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.15828,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.82943,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 152.3
+ },
+ {
+  "run": "R1",
+  "image": "od007",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.65586,
+  "tau": null,
+  "n_reliable": 9,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.06752,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.89497,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 43.1
+ },
+ {
+  "run": "R1",
+  "image": "od013",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.88626,
+  "tau": null,
+  "n_reliable": 8,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.0336,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.71514,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 134.1
+ },
+ {
+  "run": "R1",
+  "image": "od014",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 1.61843,
+  "tau": null,
+  "n_reliable": 6,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.08187,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 101.5
+ },
+ {
+  "run": "R1",
+  "image": "od017",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 2.19524,
+  "tau": null,
+  "n_reliable": 6,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.00214,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.87729,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 134.5
+ },
+ {
+  "run": "R1",
+  "image": "od018",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.52638,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.25028,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83069,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 163.2
+ },
+ {
+  "run": "R1",
+  "image": "od020",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.90693,
+  "tau": null,
+  "n_reliable": 9,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.20656,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.84603,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 131.6
+ },
+ {
+  "run": "R1",
+  "image": "od028",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.40061,
+  "tau": null,
+  "n_reliable": 11,
+  "flagged": [
+   "region 24"
+  ],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.1602,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 69.9
+ },
+ {
+  "run": "R1",
+  "image": "od029",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 2.38765,
+  "tau": null,
+  "n_reliable": 9,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.10304,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 130.3
+ },
+ {
+  "run": "R1",
+  "image": "od030",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.60411,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.03427,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.87172,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 161.5
+ },
+ {
+  "run": "R1",
+  "image": "od032",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 3.94141,
+  "tau": null,
+  "n_reliable": 8,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.13484,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 101.7
+ },
+ {
+  "run": "R1",
+  "image": "od034",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 3.9781,
+  "tau": null,
+  "n_reliable": 13,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.17064,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.74542,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 130.6
+ },
+ {
+  "run": "R1",
+  "image": "od037",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.78456,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.0324,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.86209,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 102.0
+ },
+ {
+  "run": "R1",
+  "image": "od038",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 2.21096,
+  "tau": null,
+  "n_reliable": 7,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.06926,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 101.0
+ },
+ {
+  "run": "R1",
+  "image": "od039",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 3.53927,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.06204,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 100.9
+ },
+ {
+  "run": "R1",
+  "image": "od040",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 2.28654,
+  "tau": null,
+  "n_reliable": 5,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.08527,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.7435,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 101.7
+ },
+ {
+  "run": "R1",
+  "image": "od041",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.46041,
+  "tau": null,
+  "n_reliable": 13,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.05618,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.77077,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 133.3
+ },
+ {
+  "run": "R1",
+  "image": "od043",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 2.39839,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.01473,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83605,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 99.5
+ },
+ {
+  "run": "R1",
+  "image": "od046",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 2.38835,
+  "tau": null,
+  "n_reliable": 4,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.05709,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 130.5
+ },
+ {
+  "run": "R1",
+  "image": "od047",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 4.36015,
+  "tau": null,
+  "n_reliable": 13,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.01058,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 102.1
+ },
+ {
+  "run": "R1",
+  "image": "od048",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.85543,
+  "tau": null,
+  "n_reliable": 13,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.05647,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.85122,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 134.1
+ },
+ {
+  "run": "R1",
+  "image": "od051",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.75908,
+  "tau": null,
+  "n_reliable": 13,
+  "flagged": [
+   "region 1"
+  ],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.20034,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 132.8
+ },
+ {
+  "run": "R1",
+  "image": "od053",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.04643,
+  "tau": null,
+  "n_reliable": 18,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.06451,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.87235,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 103.4
+ },
+ {
+  "run": "R1",
+  "image": "od054",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.81871,
+  "tau": null,
+  "n_reliable": 16,
+  "flagged": [
+   "region 10",
+   "region 5"
+  ],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.36418,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 289.9
+ },
+ {
+  "run": "R1",
+  "image": "od055",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.6303,
+  "tau": null,
+  "n_reliable": 16,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.03725,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83368,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 165.7
+ },
+ {
+  "run": "R1",
+  "image": "od062",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 5.92663,
+  "tau": null,
+  "n_reliable": 13,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.09153,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 161.5
+ },
+ {
+  "run": "R1",
+  "image": "od063",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.19479,
+  "tau": null,
+  "n_reliable": 13,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.11853,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.50638,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 132.4
+ },
+ {
+  "run": "R1",
+  "image": "od064",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.81533,
+  "tau": null,
+  "n_reliable": 16,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.1355,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.86691,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 163.4
+ },
+ {
+  "run": "R1",
+  "image": "od065",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 3.91915,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.04349,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.8846,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 70.6
+ },
+ {
+  "run": "R1",
+  "image": "od066",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.89358,
+  "tau": null,
+  "n_reliable": 15,
+  "flagged": [
+   "region 32"
+  ],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.04971,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 130.7
+ },
+ {
+  "run": "R1",
+  "image": "od068",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 2.26263,
+  "tau": null,
+  "n_reliable": 2,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.11006,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.88122,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 129.2
+ },
+ {
+  "run": "R1",
+  "image": "od070",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.18919,
+  "tau": null,
+  "n_reliable": 21,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.16638,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.78109,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 102.3
+ },
+ {
+  "run": "R1",
+  "image": "od072",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 6.00015,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.08977,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 101.7
+ },
+ {
+  "run": "R1",
+  "image": "od073",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 2.88612,
+  "tau": null,
+  "n_reliable": 8,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.09904,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.85464,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 129.8
+ },
+ {
+  "run": "R1",
+  "image": "od074",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.59324,
+  "tau": null,
+  "n_reliable": 18,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.02716,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.85253,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 222.0
+ },
+ {
+  "run": "R1",
+  "image": "od075",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.27624,
+  "tau": null,
+  "n_reliable": 16,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.14273,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.87061,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 162.1
+ },
+ {
+  "run": "R1",
+  "image": "od076",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.09866,
+  "tau": null,
+  "n_reliable": 15,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.09846,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.5411,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "sec": 132.6
+ },
+ {
+  "run": "R2",
+  "image": "od000_from_od070",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.90776,
+  "tau": null,
+  "n_reliable": 6,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.22691,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.88101,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od000",
+  "source": "od070",
+  "opposite": false,
+  "sec": 7.7
+ },
+ {
+  "run": "R3",
+  "image": "od000_from_od070",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.90776,
+  "tau": null,
+  "n_reliable": 8,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.23348,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.88162,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od000",
+  "source": "od070",
+  "opposite": false,
+  "sec": 164.5
+ },
+ {
+  "run": "R4",
+  "image": "od000_from_od070",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.90776,
+  "tau": null,
+  "n_reliable": 8,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.23348,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.88099,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od000",
+  "source": "od070",
+  "opposite": false,
+  "sec": 4.3
+ },
+ {
+  "run": "R2",
+  "image": "od001_from_od041",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.87528,
+  "tau": null,
+  "n_reliable": 18,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.14553,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83061,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od001",
+  "source": "od041",
+  "opposite": false,
+  "sec": 4.7
+ },
+ {
+  "run": "R3",
+  "image": "od001_from_od041",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.79681,
+  "tau": null,
+  "n_reliable": 18,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.11513,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83047,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od001",
+  "source": "od041",
+  "opposite": false,
+  "sec": 194.0
+ },
+ {
+  "run": "R4",
+  "image": "od001_from_od041",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.79681,
+  "tau": null,
+  "n_reliable": 18,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.11513,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83047,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od001",
+  "source": "od041",
+  "opposite": false,
+  "sec": 5.1
+ },
+ {
+  "run": "R2",
+  "image": "od005_from_od053",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.2017,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.15276,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.82943,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od005",
+  "source": "od053",
+  "opposite": false,
+  "sec": 3.8
+ },
+ {
+  "run": "R3",
+  "image": "od005_from_od053",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.20415,
+  "tau": null,
+  "n_reliable": 16,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.15373,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.82949,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od005",
+  "source": "od053",
+  "opposite": false,
+  "sec": 162.5
+ },
+ {
+  "run": "R4",
+  "image": "od005_from_od053",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.17099,
+  "tau": null,
+  "n_reliable": 15,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.18017,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.82949,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od005",
+  "source": "od053",
+  "opposite": false,
+  "sec": 4.3
+ },
+ {
+  "run": "R2",
+  "image": "od007_from_od063",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.42041,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.03518,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.8943,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od007",
+  "source": "od063",
+  "opposite": false,
+  "sec": 3.2
+ },
+ {
+  "run": "R3",
+  "image": "od007_from_od063",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.69666,
+  "tau": null,
+  "n_reliable": 8,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.00491,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.89348,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od007",
+  "source": "od063",
+  "opposite": false,
+  "sec": 101.9
+ },
+ {
+  "run": "R4",
+  "image": "od007_from_od063",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.6993,
+  "tau": null,
+  "n_reliable": 7,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.00557,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.75949,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od007",
+  "source": "od063",
+  "opposite": false,
+  "sec": 3.8
+ },
+ {
+  "run": "R2",
+  "image": "od013_from_od018",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.7907,
+  "tau": null,
+  "n_reliable": 6,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.04074,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.70227,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od013",
+  "source": "od018",
+  "opposite": true,
+  "sec": 2.4
+ },
+ {
+  "run": "R3",
+  "image": "od013_from_od018",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 3.11991,
+  "tau": null,
+  "n_reliable": 8,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.0231,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.70555,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od013",
+  "source": "od018",
+  "opposite": true,
+  "sec": 130.4
+ },
+ {
+  "run": "R4",
+  "image": "od013_from_od018",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 2.81165,
+  "tau": null,
+  "n_reliable": 8,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.0231,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.70555,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od013",
+  "source": "od018",
+  "opposite": true,
+  "sec": 2.9
+ },
+ {
+  "run": "R2",
+  "image": "od014_from_od073",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 4.60543,
+  "tau": null,
+  "n_reliable": 7,
+  "flagged": [
+   "ROI"
+  ],
+  "roi_flagged": true,
+  "soft": {
+   "contrast": 0.07208,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [
+   26
+  ],
+  "normals": "dsine+depth_anything",
+  "target": "od014",
+  "source": "od073",
+  "opposite": false,
+  "sec": 3.2
+ },
+ {
+  "run": "R3",
+  "image": "od014_from_od073",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 3.82693,
+  "tau": null,
+  "n_reliable": 12,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.04377,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od014",
+  "source": "od073",
+  "opposite": false,
+  "sec": 222.1
+ },
+ {
+  "run": "R4",
+  "image": "od014_from_od073",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 1.63945,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.04231,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od014",
+  "source": "od073",
+  "opposite": false,
+  "sec": 3.6
+ },
+ {
+  "run": "R2",
+  "image": "od017_from_od018",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 2.13108,
+  "tau": null,
+  "n_reliable": 8,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.01511,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.88387,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od017",
+  "source": "od018",
+  "opposite": false,
+  "sec": 4.6
+ },
+ {
+  "run": "R3",
+  "image": "od017_from_od018",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.06886,
+  "tau": null,
+  "n_reliable": 6,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.0018,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.88584,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od017",
+  "source": "od018",
+  "opposite": false,
+  "sec": 194.2
+ },
+ {
+  "run": "R4",
+  "image": "od017_from_od018",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.03172,
+  "tau": null,
+  "n_reliable": 6,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.00186,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.88584,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od017",
+  "source": "od018",
+  "opposite": false,
+  "sec": 5.1
+ },
+ {
+  "run": "R2",
+  "image": "od018_from_od030",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.65084,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.24501,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83069,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od018",
+  "source": "od030",
+  "opposite": false,
+  "sec": 3.7
+ },
+ {
+  "run": "R3",
+  "image": "od018_from_od030",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.84283,
+  "tau": null,
+  "n_reliable": 9,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.10192,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83132,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od018",
+  "source": "od030",
+  "opposite": false,
+  "sec": 163.0
+ },
+ {
+  "run": "R4",
+  "image": "od018_from_od030",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.72174,
+  "tau": null,
+  "n_reliable": 11,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.06231,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83132,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od018",
+  "source": "od030",
+  "opposite": false,
+  "sec": 4.1
+ },
+ {
+  "run": "R2",
+  "image": "od020_from_od054",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.90672,
+  "tau": null,
+  "n_reliable": 11,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.20656,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.84603,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od020",
+  "source": "od054",
+  "opposite": false,
+  "sec": 3.1
+ },
+ {
+  "run": "R3",
+  "image": "od020_from_od054",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.90768,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.25221,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.84576,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od020",
+  "source": "od054",
+  "opposite": false,
+  "sec": 130.2
+ },
+ {
+  "run": "R4",
+  "image": "od020_from_od054",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.90768,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.25221,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.84576,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od020",
+  "source": "od054",
+  "opposite": false,
+  "sec": 3.5
+ },
+ {
+  "run": "R2",
+  "image": "od028_from_od005",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.5226,
+  "tau": null,
+  "n_reliable": 13,
+  "flagged": [
+   "region 24"
+  ],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.1602,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od028",
+  "source": "od005",
+  "opposite": false,
+  "sec": 32.9
+ },
+ {
+  "run": "R3",
+  "image": "od028_from_od005",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.88008,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [
+   "region 22"
+  ],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.1374,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od028",
+  "source": "od005",
+  "opposite": false,
+  "sec": 130.5
+ },
+ {
+  "run": "R4",
+  "image": "od028_from_od005",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.89181,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [
+   "region 22",
+   "region 4"
+  ],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.13684,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od028",
+  "source": "od005",
+  "opposite": false,
+  "sec": 3.5
+ },
+ {
+  "run": "R2",
+  "image": "od029_from_od053",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 5.87828,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [
+   "ROI"
+  ],
+  "roi_flagged": true,
+  "soft": {
+   "contrast": 0.09558,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [
+   37
+  ],
+  "normals": "dsine+depth_anything",
+  "target": "od029",
+  "source": "od053",
+  "opposite": false,
+  "sec": 33.4
+ },
+ {
+  "run": "R3",
+  "image": "od029_from_od053",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 2.23051,
+  "tau": null,
+  "n_reliable": 8,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.13836,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od029",
+  "source": "od053",
+  "opposite": false,
+  "sec": 98.2
+ },
+ {
+  "run": "R4",
+  "image": "od029_from_od053",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 1.86561,
+  "tau": null,
+  "n_reliable": 7,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.18862,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od029",
+  "source": "od053",
+  "opposite": false,
+  "sec": 3.3
+ },
+ {
+  "run": "R2",
+  "image": "od030_from_od020",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.30118,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.03427,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.87172,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od030",
+  "source": "od020",
+  "opposite": false,
+  "sec": 2.4
+ },
+ {
+  "run": "R3",
+  "image": "od030_from_od020",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.43401,
+  "tau": null,
+  "n_reliable": 9,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.05602,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.87083,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od030",
+  "source": "od020",
+  "opposite": false,
+  "sec": 100.2
+ },
+ {
+  "run": "R4",
+  "image": "od030_from_od020",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.90755,
+  "tau": null,
+  "n_reliable": 9,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.05601,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.87083,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od030",
+  "source": "od020",
+  "opposite": false,
+  "sec": 2.6
+ },
+ {
+  "run": "R2",
+  "image": "od032_from_od018",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 3.32799,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.13807,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83465,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od032",
+  "source": "od018",
+  "opposite": true,
+  "sec": 3.1
+ },
+ {
+  "run": "R3",
+  "image": "od032_from_od018",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 3.98033,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.13445,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od032",
+  "source": "od018",
+  "opposite": true,
+  "sec": 160.5
+ },
+ {
+  "run": "R4",
+  "image": "od032_from_od018",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 3.61198,
+  "tau": null,
+  "n_reliable": 9,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.13468,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od032",
+  "source": "od018",
+  "opposite": true,
+  "sec": 3.4
+ },
+ {
+  "run": "R2",
+  "image": "od034_from_od018",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 3.88583,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.14189,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.72573,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od034",
+  "source": "od018",
+  "opposite": true,
+  "sec": 4.6
+ },
+ {
+  "run": "R3",
+  "image": "od034_from_od018",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.99898,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.17873,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.73445,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od034",
+  "source": "od018",
+  "opposite": true,
+  "sec": 130.9
+ },
+ {
+  "run": "R4",
+  "image": "od034_from_od018",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.01075,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.17873,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.73939,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od034",
+  "source": "od018",
+  "opposite": true,
+  "sec": 4.2
+ },
+ {
+  "run": "R2",
+  "image": "od037_from_od065",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 3.62997,
+  "tau": null,
+  "n_reliable": 15,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.0382,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.85863,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od037",
+  "source": "od065",
+  "opposite": false,
+  "sec": 3.6
+ },
+ {
+  "run": "R3",
+  "image": "od037_from_od065",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 1.49778,
+  "tau": null,
+  "n_reliable": 13,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.05605,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.84926,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od037",
+  "source": "od065",
+  "opposite": false,
+  "sec": 132.1
+ },
+ {
+  "run": "R4",
+  "image": "od037_from_od065",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 2.06629,
+  "tau": null,
+  "n_reliable": 13,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.05605,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.84926,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od037",
+  "source": "od065",
+  "opposite": false,
+  "sec": 3.7
+ },
+ {
+  "run": "R2",
+  "image": "od038_from_od020",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.1664,
+  "tau": null,
+  "n_reliable": 8,
+  "flagged": [
+   "ROI"
+  ],
+  "roi_flagged": true,
+  "soft": {
+   "contrast": 0.05761,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [
+   22
+  ],
+  "normals": "dsine+depth_anything",
+  "target": "od038",
+  "source": "od020",
+  "opposite": false,
+  "sec": 2.1
+ },
+ {
+  "run": "R3",
+  "image": "od038_from_od020",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 3.2721,
+  "tau": null,
+  "n_reliable": 5,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.17995,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od038",
+  "source": "od020",
+  "opposite": false,
+  "sec": 129.5
+ },
+ {
+  "run": "R4",
+  "image": "od038_from_od020",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 3.27836,
+  "tau": null,
+  "n_reliable": 5,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.17995,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od038",
+  "source": "od020",
+  "opposite": false,
+  "sec": 2.4
+ },
+ {
+  "run": "R2",
+  "image": "od039_from_od075",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 3.61029,
+  "tau": null,
+  "n_reliable": 13,
+  "flagged": [
+   "ROI"
+  ],
+  "roi_flagged": true,
+  "soft": {
+   "contrast": 0.06969,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [
+   45
+  ],
+  "normals": "dsine+depth_anything",
+  "target": "od039",
+  "source": "od075",
+  "opposite": false,
+  "sec": 2.9
+ },
+ {
+  "run": "R3",
+  "image": "od039_from_od075",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.35939,
+  "tau": null,
+  "n_reliable": 15,
+  "flagged": [
+   "ROI"
+  ],
+  "roi_flagged": true,
+  "soft": {
+   "contrast": 0.05429,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od039",
+  "source": "od075",
+  "opposite": false,
+  "sec": 101.0
+ },
+ {
+  "run": "R4",
+  "image": "od039_from_od075",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.68825,
+  "tau": null,
+  "n_reliable": 16,
+  "flagged": [
+   "region 2"
+  ],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.04976,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od039",
+  "source": "od075",
+  "opposite": false,
+  "sec": 4.1
+ },
+ {
+  "run": "R2",
+  "image": "od040_from_od030",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 3.73889,
+  "tau": null,
+  "n_reliable": 6,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.05414,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.71965,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od040",
+  "source": "od030",
+  "opposite": false,
+  "sec": 2.8
+ },
+ {
+  "run": "R3",
+  "image": "od040_from_od030",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.82577,
+  "tau": null,
+  "n_reliable": 8,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.09287,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.45857,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od040",
+  "source": "od030",
+  "opposite": false,
+  "sec": 222.0
+ },
+ {
+  "run": "R4",
+  "image": "od040_from_od030",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.83585,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.09287,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.45857,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od040",
+  "source": "od030",
+  "opposite": false,
+  "sec": 3.3
+ },
+ {
+  "run": "R2",
+  "image": "od041_from_od037",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.46552,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.05948,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.77077,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od041",
+  "source": "od037",
+  "opposite": false,
+  "sec": 4.4
+ },
+ {
+  "run": "R3",
+  "image": "od041_from_od037",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.39085,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.0537,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.7707,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od041",
+  "source": "od037",
+  "opposite": false,
+  "sec": 132.1
+ },
+ {
+  "run": "R4",
+  "image": "od041_from_od037",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.40788,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.0537,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.7707,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od041",
+  "source": "od037",
+  "opposite": false,
+  "sec": 5.1
+ },
+ {
+  "run": "R2",
+  "image": "od043_from_od070",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.77845,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.01473,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83605,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od043",
+  "source": "od070",
+  "opposite": false,
+  "sec": 1.9
+ },
+ {
+  "run": "R3",
+  "image": "od043_from_od070",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.90468,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.01375,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83602,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od043",
+  "source": "od070",
+  "opposite": false,
+  "sec": 226.1
+ },
+ {
+  "run": "R4",
+  "image": "od043_from_od070",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.90763,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.01375,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83602,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od043",
+  "source": "od070",
+  "opposite": false,
+  "sec": 2.6
+ },
+ {
+  "run": "R2",
+  "image": "od046_from_od072",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 5.2653,
+  "tau": null,
+  "n_reliable": 5,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.0453,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od046",
+  "source": "od072",
+  "opposite": false,
+  "sec": 2.0
+ },
+ {
+  "run": "R3",
+  "image": "od046_from_od072",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.90096,
+  "tau": null,
+  "n_reliable": 4,
+  "flagged": [
+   "region 7"
+  ],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.05876,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od046",
+  "source": "od072",
+  "opposite": false,
+  "sec": 130.1
+ },
+ {
+  "run": "R4",
+  "image": "od046_from_od072",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 3.08449,
+  "tau": null,
+  "n_reliable": 4,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.05856,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od046",
+  "source": "od072",
+  "opposite": false,
+  "sec": 2.2
+ },
+ {
+  "run": "R2",
+  "image": "od047_from_od070",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.27639,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [
+   "ROI"
+  ],
+  "roi_flagged": true,
+  "soft": {
+   "contrast": 0.0127,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [
+   41
+  ],
+  "normals": "dsine+depth_anything",
+  "target": "od047",
+  "source": "od070",
+  "opposite": false,
+  "sec": 3.6
+ },
+ {
+  "run": "R3",
+  "image": "od047_from_od070",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.90735,
+  "tau": null,
+  "n_reliable": 13,
+  "flagged": [
+   "ROI",
+   "region 14"
+  ],
+  "roi_flagged": true,
+  "soft": {
+   "contrast": 0.01057,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od047",
+  "source": "od070",
+  "opposite": false,
+  "sec": 130.6
+ },
+ {
+  "run": "R4",
+  "image": "od047_from_od070",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 6.08166,
+  "tau": null,
+  "n_reliable": 13,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.01057,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od047",
+  "source": "od070",
+  "opposite": false,
+  "sec": 3.8
+ },
+ {
+  "run": "R2",
+  "image": "od048_from_od051",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.86412,
+  "tau": null,
+  "n_reliable": 12,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.05157,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.85257,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od048",
+  "source": "od051",
+  "opposite": false,
+  "sec": 4.5
+ },
+ {
+  "run": "R3",
+  "image": "od048_from_od051",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.84426,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.06763,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.85207,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od048",
+  "source": "od051",
+  "opposite": false,
+  "sec": 131.6
+ },
+ {
+  "run": "R4",
+  "image": "od048_from_od051",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.84426,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.06763,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.85225,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od048",
+  "source": "od051",
+  "opposite": false,
+  "sec": 4.8
+ },
+ {
+  "run": "R2",
+  "image": "od051_from_od020",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.90517,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [
+   "region 1"
+  ],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.11215,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od051",
+  "source": "od020",
+  "opposite": false,
+  "sec": 3.5
+ },
+ {
+  "run": "R3",
+  "image": "od051_from_od020",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 3.21928,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.20888,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od051",
+  "source": "od020",
+  "opposite": false,
+  "sec": 131.7
+ },
+ {
+  "run": "R4",
+  "image": "od051_from_od020",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 3.52603,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.20888,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od051",
+  "source": "od020",
+  "opposite": false,
+  "sec": 3.4
+ },
+ {
+  "run": "R2",
+  "image": "od053_from_od037",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 3.96563,
+  "tau": null,
+  "n_reliable": 20,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.03841,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.87235,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od053",
+  "source": "od037",
+  "opposite": false,
+  "sec": 4.9
+ },
+ {
+  "run": "R3",
+  "image": "od053_from_od037",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.68796,
+  "tau": null,
+  "n_reliable": 17,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.05562,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.87212,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od053",
+  "source": "od037",
+  "opposite": false,
+  "sec": 131.1
+ },
+ {
+  "run": "R4",
+  "image": "od053_from_od037",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 3.95346,
+  "tau": null,
+  "n_reliable": 17,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.05551,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.87212,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od053",
+  "source": "od037",
+  "opposite": false,
+  "sec": 5.4
+ },
+ {
+  "run": "R2",
+  "image": "od054_from_od047",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.87224,
+  "tau": null,
+  "n_reliable": 18,
+  "flagged": [
+   "region 10"
+  ],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.39264,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od054",
+  "source": "od047",
+  "opposite": false,
+  "sec": 4.0
+ },
+ {
+  "run": "R3",
+  "image": "od054_from_od047",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 6.14676,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.36762,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od054",
+  "source": "od047",
+  "opposite": false,
+  "sec": 311.6
+ },
+ {
+  "run": "R4",
+  "image": "od054_from_od047",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 5.89299,
+  "tau": null,
+  "n_reliable": 13,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.31659,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od054",
+  "source": "od047",
+  "opposite": false,
+  "sec": 3.3
+ },
+ {
+  "run": "R2",
+  "image": "od055_from_od005",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.61493,
+  "tau": null,
+  "n_reliable": 18,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.03968,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83368,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od055",
+  "source": "od005",
+  "opposite": false,
+  "sec": 61.2
+ },
+ {
+  "run": "R3",
+  "image": "od055_from_od005",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.31844,
+  "tau": null,
+  "n_reliable": 17,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.03661,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83436,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od055",
+  "source": "od005",
+  "opposite": false,
+  "sec": 685.5
+ },
+ {
+  "run": "R4",
+  "image": "od055_from_od005",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.8812,
+  "tau": null,
+  "n_reliable": 16,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.03658,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83436,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od055",
+  "source": "od005",
+  "opposite": false,
+  "sec": 5.9
+ },
+ {
+  "run": "R2",
+  "image": "od062_from_od070",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 5.92681,
+  "tau": null,
+  "n_reliable": 15,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.05734,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od062",
+  "source": "od070",
+  "opposite": false,
+  "sec": 3.5
+ },
+ {
+  "run": "R3",
+  "image": "od062_from_od070",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.90775,
+  "tau": null,
+  "n_reliable": 16,
+  "flagged": [
+   "ROI"
+  ],
+  "roi_flagged": true,
+  "soft": {
+   "contrast": 0.10037,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od062",
+  "source": "od070",
+  "opposite": false,
+  "sec": 163.0
+ },
+ {
+  "run": "R4",
+  "image": "od062_from_od070",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 5.23675,
+  "tau": null,
+  "n_reliable": 16,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.11032,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.0,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od062",
+  "source": "od070",
+  "opposite": false,
+  "sec": 3.4
+ },
+ {
+  "run": "R2",
+  "image": "od063_from_od073",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.76445,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.08232,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.5095,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od063",
+  "source": "od073",
+  "opposite": false,
+  "sec": 4.1
+ },
+ {
+  "run": "R3",
+  "image": "od063_from_od073",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.69344,
+  "tau": null,
+  "n_reliable": 13,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.09214,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.5285,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od063",
+  "source": "od073",
+  "opposite": false,
+  "sec": 129.5
+ },
+ {
+  "run": "R4",
+  "image": "od063_from_od073",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.94655,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.11847,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.5285,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od063",
+  "source": "od073",
+  "opposite": false,
+  "sec": 4.3
+ },
+ {
+  "run": "R2",
+  "image": "od064_from_od054",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.89141,
+  "tau": null,
+  "n_reliable": 18,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.13478,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.86691,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od064",
+  "source": "od054",
+  "opposite": false,
+  "sec": 4.4
+ },
+ {
+  "run": "R3",
+  "image": "od064_from_od054",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.78728,
+  "tau": null,
+  "n_reliable": 16,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.12897,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.86666,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od064",
+  "source": "od054",
+  "opposite": false,
+  "sec": 162.5
+ },
+ {
+  "run": "R4",
+  "image": "od064_from_od054",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.04116,
+  "tau": null,
+  "n_reliable": 16,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.1294,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.86666,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od064",
+  "source": "od054",
+  "opposite": false,
+  "sec": 5.0
+ },
+ {
+  "run": "R2",
+  "image": "od065_from_od075",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 3.97852,
+  "tau": null,
+  "n_reliable": 16,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.04492,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.88452,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od065",
+  "source": "od075",
+  "opposite": false,
+  "sec": 3.9
+ },
+ {
+  "run": "R3",
+  "image": "od065_from_od075",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 3.81176,
+  "tau": null,
+  "n_reliable": 13,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.04248,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.88557,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od065",
+  "source": "od075",
+  "opposite": false,
+  "sec": 129.4
+ },
+ {
+  "run": "R4",
+  "image": "od065_from_od075",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 3.86725,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.04373,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.88557,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od065",
+  "source": "od075",
+  "opposite": false,
+  "sec": 4.1
+ },
+ {
+  "run": "R2",
+  "image": "od066_from_od063",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.90737,
+  "tau": null,
+  "n_reliable": 14,
+  "flagged": [
+   "region 32",
+   "ROI"
+  ],
+  "roi_flagged": true,
+  "soft": {
+   "contrast": 0.0517,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [
+   34
+  ],
+  "normals": "dsine+depth_anything",
+  "target": "od066",
+  "source": "od063",
+  "opposite": false,
+  "sec": 4.0
+ },
+ {
+  "run": "R3",
+  "image": "od066_from_od063",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 6.20904,
+  "tau": null,
+  "n_reliable": 11,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.04978,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od066",
+  "source": "od063",
+  "opposite": false,
+  "sec": 129.1
+ },
+ {
+  "run": "R4",
+  "image": "od066_from_od063",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 5.78496,
+  "tau": null,
+  "n_reliable": 11,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.05369,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od066",
+  "source": "od063",
+  "opposite": false,
+  "sec": 4.1
+ },
+ {
+  "run": "R2",
+  "image": "od068_from_od074",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 2.26263,
+  "tau": null,
+  "n_reliable": 2,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.11006,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.88122,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od068",
+  "source": "od074",
+  "opposite": false,
+  "sec": 2.5
+ },
+ {
+  "run": "R3",
+  "image": "od068_from_od074",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.57457,
+  "tau": null,
+  "n_reliable": 3,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.15396,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.8814,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od068",
+  "source": "od074",
+  "opposite": false,
+  "sec": 128.7
+ },
+ {
+  "run": "R4",
+  "image": "od068_from_od074",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.98588,
+  "tau": null,
+  "n_reliable": 4,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.16939,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.8814,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od068",
+  "source": "od074",
+  "opposite": false,
+  "sec": 2.2
+ },
+ {
+  "run": "R2",
+  "image": "od070_from_od072",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.1049,
+  "tau": null,
+  "n_reliable": 20,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.16409,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.7649,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od070",
+  "source": "od072",
+  "opposite": false,
+  "sec": 4.2
+ },
+ {
+  "run": "R3",
+  "image": "od070_from_od072",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.5525,
+  "tau": null,
+  "n_reliable": 22,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.17151,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.68253,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od070",
+  "source": "od072",
+  "opposite": false,
+  "sec": 131.0
+ },
+ {
+  "run": "R4",
+  "image": "od070_from_od072",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.09001,
+  "tau": null,
+  "n_reliable": 20,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.1798,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.68253,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od070",
+  "source": "od072",
+  "opposite": false,
+  "sec": 4.8
+ },
+ {
+  "run": "R2",
+  "image": "od072_from_od076",
+  "verdict": "CONSISTENT",
+  "reason": "",
+  "S_img": 5.75768,
+  "tau": null,
+  "n_reliable": 15,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.08426,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od072",
+  "source": "od076",
+  "opposite": false,
+  "sec": 4.0
+ },
+ {
+  "run": "R3",
+  "image": "od072_from_od076",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.90771,
+  "tau": null,
+  "n_reliable": 16,
+  "flagged": [
+   "region 1"
+  ],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.09917,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od072",
+  "source": "od076",
+  "opposite": false,
+  "sec": 131.0
+ },
+ {
+  "run": "R4",
+  "image": "od072_from_od076",
+  "verdict": "SUSPICIOUS",
+  "reason": "",
+  "S_img": 6.90456,
+  "tau": null,
+  "n_reliable": 16,
+  "flagged": [
+   "region 1"
+  ],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.09899,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": null,
+   "threshold": 0.28631,
+   "conflict": false
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od072",
+  "source": "od076",
+  "opposite": false,
+  "sec": 4.1
+ },
+ {
+  "run": "R2",
+  "image": "od073_from_od005",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 2.69872,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.10098,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.85464,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od073",
+  "source": "od005",
+  "opposite": false,
+  "sec": 3.3
+ },
+ {
+  "run": "R3",
+  "image": "od073_from_od005",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 2.87044,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.10118,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.85466,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od073",
+  "source": "od005",
+  "opposite": false,
+  "sec": 99.1
+ },
+ {
+  "run": "R4",
+  "image": "od073_from_od005",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 2.91569,
+  "tau": null,
+  "n_reliable": 9,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.09227,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.85466,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od073",
+  "source": "od005",
+  "opposite": false,
+  "sec": 4.2
+ },
+ {
+  "run": "R2",
+  "image": "od074_from_od064",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.68627,
+  "tau": null,
+  "n_reliable": 18,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.02016,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.84644,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od074",
+  "source": "od064",
+  "opposite": false,
+  "sec": 4.7
+ },
+ {
+  "run": "R3",
+  "image": "od074_from_od064",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.02824,
+  "tau": null,
+  "n_reliable": 17,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.02136,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.84663,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od074",
+  "source": "od064",
+  "opposite": false,
+  "sec": 131.1
+ },
+ {
+  "run": "R4",
+  "image": "od074_from_od064",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.07639,
+  "tau": null,
+  "n_reliable": 17,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.02136,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.83205,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od074",
+  "source": "od064",
+  "opposite": false,
+  "sec": 4.2
+ },
+ {
+  "run": "R2",
+  "image": "od075_from_od020",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.11092,
+  "tau": null,
+  "n_reliable": 11,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.1622,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.87061,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od075",
+  "source": "od020",
+  "opposite": false,
+  "sec": 2.9
+ },
+ {
+  "run": "R3",
+  "image": "od075_from_od020",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.33445,
+  "tau": null,
+  "n_reliable": 12,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.17293,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.87039,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od075",
+  "source": "od020",
+  "opposite": false,
+  "sec": 159.7
+ },
+ {
+  "run": "R4",
+  "image": "od075_from_od020",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 5.28674,
+  "tau": null,
+  "n_reliable": 12,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.17293,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.87039,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od075",
+  "source": "od020",
+  "opposite": false,
+  "sec": 3.1
+ },
+ {
+  "run": "R2",
+  "image": "od076_from_od005",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 6.10589,
+  "tau": null,
+  "n_reliable": 15,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.09846,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.5411,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od076",
+  "source": "od005",
+  "opposite": false,
+  "sec": 4.4
+ },
+ {
+  "run": "R3",
+  "image": "od076_from_od005",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 3.10115,
+  "tau": null,
+  "n_reliable": 10,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.12568,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.54529,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od076",
+  "source": "od005",
+  "opposite": false,
+  "sec": 99.8
+ },
+ {
+  "run": "R4",
+  "image": "od076_from_od005",
+  "verdict": "CONFLICT",
+  "reason": "cast shadows on a flat surface show more than one darkness level: several light sources",
+  "S_img": 4.08513,
+  "tau": null,
+  "n_reliable": 9,
+  "flagged": [],
+  "roi_flagged": false,
+  "soft": {
+   "contrast": 0.10111,
+   "threshold": 0.42476,
+   "abstain": false
+  },
+  "shadow": {
+   "value": 0.54529,
+   "threshold": 0.28631,
+   "conflict": true
+  },
+  "panel_flagged": [],
+  "normals": "dsine+depth_anything",
+  "target": "od076",
+  "source": "od005",
+  "opposite": false,
+  "sec": 3.7
+ }
+]

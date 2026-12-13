@@ -33,13 +33,27 @@ Held-out test on the MIT Intrinsic Images objects (`eval/mit_panel.py`, `data/re
 | alpha = 0.10 | 6.8% | 50% | 60% |
 | alpha = 0.05 | 3.5% | 34% | 54% |
 
-Bigger lighting mismatches are easier to catch. On real outdoor photos it is not ready yet: 4 of 6 unedited car photos were wrongly flagged (`docs/dev/BUILD_LOG.md`).
+Bigger lighting mismatches are easier to catch.
+
+**Outdoor photos: not ready.** Pre-registered test on 39 unedited Wikimedia photos and 39 photos with a pasted object
+([PREREG](docs/PREREG_outdoor.md), [result](docs/RESULT_outdoor.md)):
+
+| Outdoor test half | Bar | Before | After the outdoor fix |
+|---|---|---|---|
+| False alarms, whole photo | <= 10% | 76.9% | **0.0%** |
+| False alarms, marked area | <= 10% | 92.3% | 12.8% |
+| Pasted objects caught, marked area | >= 40% | 82.1% | 12.8% |
+| Photos left INSUFFICIENT | <= 50% | 0.0% | 2.6% |
+
+The fix (sky kept out of the vote, a shadow test that misread textured ground switched off, wider region estimates
+for noisy real normals) stops the false alarms. It fails the test anyway: spliced photos are flagged no more often
+than unedited ones, before or after. The old 82% "caught" was noise; it flagged 92% of the same photos unedited.
 
 ## Tests
 
 ```bash
 pip install -r requirements-core.txt
-python -m pytest                       # 69 tests
+python -m pytest                       # 72 tests
 node viewer/tests/parity.test.mjs      # JS viewer matches the Python pipeline (506 checks)
 ```
 
