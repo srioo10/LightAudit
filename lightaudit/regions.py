@@ -113,9 +113,25 @@ def apply_roi(labels, meta, roi: np.ndarray, cfg: Config = Config()):
     return labels, [m for m in meta if (labels == m["id"]).any()]
 
 
+def _sky_like(px: np.ndarray, g: np.ndarray, mask: np.ndarray, cfg: Config) -> bool:
+    """Clear blue sky or plain cloud in the upper part of the frame: smooth, and either blue or bright and grey.
+    A smooth sky gradient fitted with predicted 'normals' gave a confident, wrong light on real photos and outvoted
+    the real surfaces (docs/RESULT_outdoor.md)."""
+    if np.nonzero(mask)[0].min() > cfg.sky_top_frac * mask.shape[0]:
+        return False
+    r, gr, b = px.mean(0)
+    med = float(np.median(g))
+    # blue sky touching the top edge may hold thin branches or cloud texture, so it gets a looser smoothness limit
+    blue = b > r + 0.12 and b >= gr and b > 0.35 and mask[0].any() and med < 2.5 * cfg.sky_grad_max
+    cloud = px.mean() > 0.6 and px.max(1).mean() - px.min(1).mean() < 0.08 and med < cfg.sky_grad_max
+    return bool(blue or cloud)
+
+
 def auto_exclude(rgb, labels, meta, cfg: Config = Config()):
     """Marks sky, mostly-saturated and tiny regions as excluded (kept in the output with weight 0)."""
     Y = luminance(rgb)
+    rgbf = np.asarray(rgb, np.float32) / (255.0 if rgb.dtype == np.uint8 else 1.0)
+    grad = np.hypot(cv2.Sobel(Y.astype(np.float32), cv2.CV_32F, 1, 0), cv2.Sobel(Y.astype(np.float32), cv2.CV_32F, 0, 1))
     for m in meta:
         if m.get("source") == "roi":  # the user asked for this area to be checked: never drop it automatically
             continue
@@ -126,7 +142,7 @@ def auto_exclude(rgb, labels, meta, cfg: Config = Config()):
             why = "smaller than the minimum region size"
         elif (y > cfg.sat_hi).mean() > 0.4:
             why = "mostly saturated"
-        elif mask[0].any() and y.mean() > 0.6 and y.std() < 0.04:
+        elif (mask[0].any() and y.mean() > 0.6 and y.std() < 0.04) or _sky_like(rgbf[mask], grad[mask], mask, cfg):
             why = "looks like sky"
         if why:
             m.update(excluded=True, exclude_reason=why)

@@ -1,0 +1,8292 @@
+[
+ {
+  "setting": {},
+  "score": {
+   "R1_false_alarm": {
+    "k": 14,
+    "n": 40,
+    "rate": 0.35,
+    "lo": 0.2213433317104915,
+    "hi": 0.5049440300646263
+   },
+   "R1_suspicious_only": {
+    "k": 11,
+    "n": 40,
+    "rate": 0.275,
+    "lo": 0.1610785343314309,
+    "hi": 0.4283525083312457
+   },
+   "R1_insufficient": {
+    "k": 2,
+    "n": 40,
+    "rate": 0.05,
+    "lo": 0.013820377146101098,
+    "hi": 0.165041708179252
+   },
+   "R2_false_alarm": {
+    "k": 27,
+    "n": 40,
+    "rate": 0.675,
+    "lo": 0.52017458088898,
+    "hi": 0.7991568303733828
+   },
+   "R3_caught": {
+    "k": 17,
+    "n": 40,
+    "rate": 0.425,
+    "lo": 0.28509168524815875,
+    "hi": 0.5780519956394001
+   },
+   "R3_caught_roi_flagged": {
+    "k": 4,
+    "n": 40,
+    "rate": 0.1,
+    "lo": 0.03957888759557486,
+    "hi": 0.23052074380473897
+   },
+   "R3_caught_opposite_side": {
+    "k": 5,
+    "n": 9,
+    "rate": 0.5555555555555556,
+    "lo": 0.2666473457440297,
+    "hi": 0.811224570528086
+   },
+   "R4_caught_auto": {
+    "k": 13,
+    "n": 40,
+    "rate": 0.325,
+    "lo": 0.20084316962661725,
+    "hi": 0.4798254191110201
+   },
+   "verdicts": {
+    "R1": {
+     "CONSISTENT": 24,
+     "SUSPICIOUS": 11,
+     "INSUFFICIENT": 2,
+     "CONFLICT": 3
+    },
+    "R2": {
+     "CONSISTENT": 11,
+     "SUSPICIOUS": 26,
+     "INSUFFICIENT": 2,
+     "CONFLICT": 1
+    },
+    "R3": {
+     "CONSISTENT": 23,
+     "SUSPICIOUS": 14,
+     "INSUFFICIENT": 0,
+     "CONFLICT": 3
+    },
+    "R4": {
+     "CONSISTENT": 26,
+     "SUSPICIOUS": 9,
+     "INSUFFICIENT": 1,
+     "CONFLICT": 4
+    }
+   },
+   "pass": {
+    "bar1": false,
+    "bar2": false,
+    "bar3": true,
+    "bar4": true,
+    "all": false
+   }
+  },
+  "rows": [
+   {
+    "run": "R1",
+    "image": "od002",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.15369,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.52387,
+    "n_reliable": 19,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od004",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.8556,
+    "n_reliable": 27,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.4818,
+    "n_reliable": 7,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.67656,
+    "n_reliable": 17,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od009",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.81808,
+    "n_reliable": 10,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od010",
+    "verdict": "CONFLICT",
+    "roi_flagged": false,
+    "S_img": 6.37361,
+    "n_reliable": 9,
+    "reason": "reference regions disagree: several lights or poor geometry"
+   },
+   {
+    "run": "R1",
+    "image": "od011",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.97209,
+    "n_reliable": 4,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.26708,
+    "n_reliable": 17,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.79249,
+    "n_reliable": 10,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.74651,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od019",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.68854,
+    "n_reliable": 6,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.9912,
+    "n_reliable": 27,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.19044,
+    "n_reliable": 30,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.41501,
+    "n_reliable": 14,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od024",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.31497,
+    "n_reliable": 6,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od025",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.52577,
+    "n_reliable": 34,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od026",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.48877,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od027",
+    "verdict": "CONFLICT",
+    "roi_flagged": false,
+    "S_img": 6.76797,
+    "n_reliable": 26,
+    "reason": "reference regions disagree: several lights or poor geometry"
+   },
+   {
+    "run": "R1",
+    "image": "od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.29978,
+    "n_reliable": 3,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.79905,
+    "n_reliable": 5,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od035",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.90639,
+    "n_reliable": 6,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od036",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 2.23565,
+    "n_reliable": 5,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)"
+   },
+   {
+    "run": "R1",
+    "image": "od042",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.61857,
+    "n_reliable": 11,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od044",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.72999,
+    "n_reliable": 8,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.17179,
+    "n_reliable": 13,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od049",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.90718,
+    "n_reliable": 23,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od050",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.79935,
+    "n_reliable": 19,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.36614,
+    "n_reliable": 25,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.90775,
+    "n_reliable": 16,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.12363,
+    "n_reliable": 15,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od058",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.41033,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od059",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.12594,
+    "n_reliable": 12,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od060",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.83793,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.1565,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od067",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 3.17932,
+    "n_reliable": 3,
+    "reason": "the light looks diffuse (overcast, or everything in shade): shading carries no direction"
+   },
+   {
+    "run": "R1",
+    "image": "od069",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.60048,
+    "n_reliable": 6,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od071",
+    "verdict": "CONFLICT",
+    "roi_flagged": false,
+    "S_img": 6.90056,
+    "n_reliable": 14,
+    "reason": "reference regions disagree: several lights or poor geometry"
+   },
+   {
+    "run": "R1",
+    "image": "od077",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.81712,
+    "n_reliable": 20,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od078",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.84946,
+    "n_reliable": 17,
+    "reason": ""
+   },
+   {
+    "run": "R2",
+    "image": "od002_from_od057",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 6.58039,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od002_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.62652,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od002_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.62652,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od003_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 5.50733,
+    "n_reliable": 20,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od003_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.98008,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od003_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.98008,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od004_from_od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.83535,
+    "n_reliable": 25,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od004_from_od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.19173,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od004_from_od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.01502,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od006_from_od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 4.54778,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od006_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.27837,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od006_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.01194,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od008_from_od031",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 5.67656,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od008_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.89417,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od008_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.89417,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od009_from_od016",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 6.90076,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od009_from_od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.49699,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od009_from_od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.65937,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od010_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.24554,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od010_from_od008",
+    "verdict": "CONFLICT",
+    "roi_flagged": false,
+    "S_img": 6.90573,
+    "n_reliable": 10,
+    "reason": "reference regions disagree: several lights or poor geometry",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od010_from_od008",
+    "verdict": "CONFLICT",
+    "roi_flagged": false,
+    "S_img": 6.90771,
+    "n_reliable": 10,
+    "reason": "reference regions disagree: several lights or poor geometry",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od011_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 1.26665,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od011_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.0081,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od011_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.19223,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od012_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.90987,
+    "n_reliable": 19,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od012_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.84565,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od012_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.27856,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od015_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 6.85325,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od015_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.71489,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od015_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.71489,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od016_from_od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.74651,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od016_from_od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.41186,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od016_from_od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.30881,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od019_from_od008",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.68616,
+    "n_reliable": 7,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od019_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.90417,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od019_from_od008",
+    "verdict": "CONFLICT",
+    "roi_flagged": false,
+    "S_img": 6.76377,
+    "n_reliable": 8,
+    "reason": "reference regions disagree: several lights or poor geometry",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od021_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.77143,
+    "n_reliable": 28,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od021_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.98429,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od021_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.07615,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od022_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 5.19044,
+    "n_reliable": 30,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od022_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.59656,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od022_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.60092,
+    "n_reliable": 28,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od023_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.41501,
+    "n_reliable": 14,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od023_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.78796,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od023_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.78869,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od024_from_od012",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 1.31497,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od024_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.77345,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od024_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.83192,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od025_from_od077",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.52577,
+    "n_reliable": 34,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od025_from_od077",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.77197,
+    "n_reliable": 35,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od025_from_od077",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.77197,
+    "n_reliable": 35,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od026_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 6.48877,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od026_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.53255,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od026_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.59428,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od027_from_od023",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.77473,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od027_from_od023",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.90773,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od027_from_od023",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.90775,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od031_from_od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.29978,
+    "n_reliable": 3,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od031_from_od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.7947,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od031_from_od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.99671,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od033_from_od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.78631,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od033_from_od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.42872,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od033_from_od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.27811,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od035_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.90701,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od035_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.90734,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od035_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.90757,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od036_from_od045",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 6.89462,
+    "n_reliable": 5,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od036_from_od045",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 6.49524,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od036_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.03865,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od042_from_od022",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.80551,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od042_from_od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.61361,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od042_from_od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.61361,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od044_from_od052",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 3.73399,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od044_from_od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.80059,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od044_from_od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.29934,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od045_from_od012",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 6.69812,
+    "n_reliable": 13,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od045_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.50037,
+    "n_reliable": 13,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od045_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.73201,
+    "n_reliable": 13,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od049_from_od021",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.90731,
+    "n_reliable": 23,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od049_from_od021",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 3.11892,
+    "n_reliable": 23,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od049_from_od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.94575,
+    "n_reliable": 22,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od050_from_od006",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.82399,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od050_from_od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.28718,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od050_from_od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.36742,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od052_from_od031",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 5.68682,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od052_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.63191,
+    "n_reliable": 22,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od052_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.23011,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od056_from_od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.90774,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od056_from_od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.90577,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od056_from_od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.90775,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od057_from_od019",
+    "verdict": "CONFLICT",
+    "roi_flagged": false,
+    "S_img": 6.41461,
+    "n_reliable": 16,
+    "reason": "reference regions disagree: several lights or poor geometry",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od057_from_od019",
+    "verdict": "CONFLICT",
+    "roi_flagged": false,
+    "S_img": 6.38783,
+    "n_reliable": 14,
+    "reason": "reference regions disagree: several lights or poor geometry",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od057_from_od019",
+    "verdict": "CONFLICT",
+    "roi_flagged": false,
+    "S_img": 6.38783,
+    "n_reliable": 14,
+    "reason": "reference regions disagree: several lights or poor geometry",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od058_from_od077",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.5269,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od058_from_od077",
+    "verdict": "CONFLICT",
+    "roi_flagged": false,
+    "S_img": 6.69037,
+    "n_reliable": 9,
+    "reason": "reference regions disagree: several lights or poor geometry",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od058_from_od077",
+    "verdict": "CONFLICT",
+    "roi_flagged": false,
+    "S_img": 6.69037,
+    "n_reliable": 9,
+    "reason": "reference regions disagree: several lights or poor geometry",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od059_from_od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 5.29803,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od059_from_od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.62535,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od059_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.24184,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od060_from_od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.81323,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od060_from_od021",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 5.06406,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od060_from_od021",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 4.16878,
+    "n_reliable": 8,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od061_from_od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.17954,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od061_from_od033",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 2.86354,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od061_from_od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.90031,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od067_from_od045",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 3.17932,
+    "n_reliable": 3,
+    "reason": "the light looks diffuse (overcast, or everything in shade): shading carries no direction",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od067_from_od045",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.73756,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od067_from_od045",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.75824,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od069_from_od035",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.13293,
+    "n_reliable": 7,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od069_from_od035",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.64539,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od069_from_od035",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.8766,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od071_from_od026",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.60894,
+    "n_reliable": 15,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od071_from_od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.2759,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od071_from_od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.22547,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od077_from_od045",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.88792,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od077_from_od045",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.81102,
+    "n_reliable": 20,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od077_from_od045",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.81102,
+    "n_reliable": 20,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od078_from_od058",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.63994,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od078_from_od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.24784,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od078_from_od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.58664,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   }
+  ]
+ },
+ {
+  "setting": {
+   "kde_h": 18.0
+  },
+  "score": {
+   "R1_false_alarm": {
+    "k": 7,
+    "n": 40,
+    "rate": 0.175,
+    "lo": 0.08745302996883066,
+    "hi": 0.3195029205439244
+   },
+   "R1_suspicious_only": {
+    "k": 7,
+    "n": 40,
+    "rate": 0.175,
+    "lo": 0.08745302996883066,
+    "hi": 0.3195029205439244
+   },
+   "R1_insufficient": {
+    "k": 4,
+    "n": 40,
+    "rate": 0.1,
+    "lo": 0.03957888759557486,
+    "hi": 0.23052074380473897
+   },
+   "R2_false_alarm": {
+    "k": 20,
+    "n": 40,
+    "rate": 0.5,
+    "lo": 0.35199278797099753,
+    "hi": 0.6480072120290025
+   },
+   "R3_caught": {
+    "k": 8,
+    "n": 40,
+    "rate": 0.2,
+    "lo": 0.10499864973166874,
+    "hi": 0.34757607381856676
+   },
+   "R3_caught_roi_flagged": {
+    "k": 3,
+    "n": 40,
+    "rate": 0.075,
+    "lo": 0.025835556771858226,
+    "hi": 0.19864530159097524
+   },
+   "R3_caught_opposite_side": {
+    "k": 2,
+    "n": 9,
+    "rate": 0.2222222222222222,
+    "lo": 0.06322376231222723,
+    "hi": 0.5474166563271946
+   },
+   "R4_caught_auto": {
+    "k": 6,
+    "n": 40,
+    "rate": 0.15,
+    "lo": 0.07061091708507435,
+    "hi": 0.2907262603902003
+   },
+   "verdicts": {
+    "R1": {
+     "CONSISTENT": 29,
+     "SUSPICIOUS": 7,
+     "INSUFFICIENT": 4,
+     "CONFLICT": 0
+    },
+    "R2": {
+     "CONSISTENT": 18,
+     "SUSPICIOUS": 20,
+     "INSUFFICIENT": 2,
+     "CONFLICT": 0
+    },
+    "R3": {
+     "CONSISTENT": 32,
+     "SUSPICIOUS": 8,
+     "INSUFFICIENT": 0,
+     "CONFLICT": 0
+    },
+    "R4": {
+     "CONSISTENT": 33,
+     "SUSPICIOUS": 6,
+     "INSUFFICIENT": 1,
+     "CONFLICT": 0
+    }
+   },
+   "pass": {
+    "bar1": false,
+    "bar2": false,
+    "bar3": false,
+    "bar4": true,
+    "all": false
+   }
+  },
+  "rows": [
+   {
+    "run": "R1",
+    "image": "od002",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.96271,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.48296,
+    "n_reliable": 19,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od004",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.31117,
+    "n_reliable": 27,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.04994,
+    "n_reliable": 7,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.50231,
+    "n_reliable": 17,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od009",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.26394,
+    "n_reliable": 10,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.56958,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od011",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.96764,
+    "n_reliable": 4,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.46164,
+    "n_reliable": 17,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.30517,
+    "n_reliable": 10,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.55819,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od019",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.8306,
+    "n_reliable": 6,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.54107,
+    "n_reliable": 27,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.00658,
+    "n_reliable": 30,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.17535,
+    "n_reliable": 14,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od024",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.16886,
+    "n_reliable": 6,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od025",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.21663,
+    "n_reliable": 34,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.21659,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od027",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.43872,
+    "n_reliable": 26,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.05707,
+    "n_reliable": 3,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.44409,
+    "n_reliable": 5,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od035",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 6.77865,
+    "n_reliable": 6,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)"
+   },
+   {
+    "run": "R1",
+    "image": "od036",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 2.03797,
+    "n_reliable": 5,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)"
+   },
+   {
+    "run": "R1",
+    "image": "od042",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.25057,
+    "n_reliable": 11,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od044",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.97142,
+    "n_reliable": 8,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.49568,
+    "n_reliable": 13,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od049",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.85219,
+    "n_reliable": 23,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od050",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.43522,
+    "n_reliable": 19,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.50339,
+    "n_reliable": 25,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.8919,
+    "n_reliable": 16,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.72255,
+    "n_reliable": 15,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.7705,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od059",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.66071,
+    "n_reliable": 12,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od060",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 4.58552,
+    "n_reliable": 9,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)"
+   },
+   {
+    "run": "R1",
+    "image": "od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.3494,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od067",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 2.35846,
+    "n_reliable": 3,
+    "reason": "the light looks diffuse (overcast, or everything in shade): shading carries no direction"
+   },
+   {
+    "run": "R1",
+    "image": "od069",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.87596,
+    "n_reliable": 6,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od071",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.59648,
+    "n_reliable": 14,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.46428,
+    "n_reliable": 20,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od078",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.5879,
+    "n_reliable": 17,
+    "reason": ""
+   },
+   {
+    "run": "R2",
+    "image": "od002_from_od057",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 6.00828,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od002_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.6892,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od002_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.6892,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od003_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 3.83615,
+    "n_reliable": 20,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od003_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.69487,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od003_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.82418,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od004_from_od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.17371,
+    "n_reliable": 25,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od004_from_od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.3367,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od004_from_od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.01449,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od006_from_od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 3.07908,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od006_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.84631,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od006_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.97525,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od008_from_od031",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 4.50231,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od008_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.49869,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od008_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.49869,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od009_from_od016",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 6.53054,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od009_from_od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.56859,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od009_from_od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.79825,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od010_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.6536,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od010_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.12925,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od010_from_od008",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.56417,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od011_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 1.22727,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od011_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.11275,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od011_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.75459,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od012_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.79229,
+    "n_reliable": 19,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od012_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.03824,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od012_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.17933,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od015_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 6.68376,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od015_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.06095,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od015_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.20331,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od016_from_od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.55819,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od016_from_od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.93977,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od016_from_od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.00575,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od019_from_od008",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.75215,
+    "n_reliable": 7,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od019_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.50759,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od019_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.57172,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od021_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.58163,
+    "n_reliable": 28,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od021_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.26594,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od021_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.36711,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od022_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 4.00658,
+    "n_reliable": 30,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od022_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.10921,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od022_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.12685,
+    "n_reliable": 28,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od023_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.17535,
+    "n_reliable": 14,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od023_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.5029,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od023_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.2054,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od024_from_od012",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 1.16886,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od024_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.51637,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od024_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.56948,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od025_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.21663,
+    "n_reliable": 34,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od025_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.04527,
+    "n_reliable": 35,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od025_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.04527,
+    "n_reliable": 35,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od026_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 5.21659,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od026_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.0244,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od026_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.0244,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od027_from_od023",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.5343,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od027_from_od023",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.88628,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od027_from_od023",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.90513,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od031_from_od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.05707,
+    "n_reliable": 3,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od031_from_od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.11798,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od031_from_od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.40288,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od033_from_od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.43935,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od033_from_od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.08832,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od033_from_od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.19406,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od035_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.82034,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od035_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.83584,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od035_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.86892,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od036_from_od045",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 6.22079,
+    "n_reliable": 5,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od036_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.31432,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od036_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.52813,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od042_from_od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.83123,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od042_from_od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.58229,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od042_from_od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.58656,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od044_from_od052",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 2.74129,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od044_from_od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.73223,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od044_from_od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.85673,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od045_from_od012",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 6.35055,
+    "n_reliable": 13,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od045_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.66893,
+    "n_reliable": 13,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od045_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.79344,
+    "n_reliable": 13,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od049_from_od021",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.8429,
+    "n_reliable": 23,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od049_from_od021",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 2.11815,
+    "n_reliable": 23,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od049_from_od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.44306,
+    "n_reliable": 22,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od050_from_od006",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.49548,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od050_from_od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.26707,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od050_from_od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.33187,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od052_from_od031",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 3.41597,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od052_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.24031,
+    "n_reliable": 22,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od052_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.0979,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od056_from_od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.88499,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od056_from_od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.68672,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od056_from_od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.8807,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od057_from_od019",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.85554,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od057_from_od019",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.18391,
+    "n_reliable": 14,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od057_from_od019",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.18391,
+    "n_reliable": 14,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od058_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.62636,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od058_from_od077",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.3613,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od058_from_od077",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.3613,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od059_from_od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 4.16849,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od059_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.89874,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od059_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.56878,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od060_from_od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.41074,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od060_from_od021",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 3.9246,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od060_from_od021",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 6.23607,
+    "n_reliable": 8,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od061_from_od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.15335,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od061_from_od033",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 2.90668,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od061_from_od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.37943,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od067_from_od045",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 2.35846,
+    "n_reliable": 3,
+    "reason": "the light looks diffuse (overcast, or everything in shade): shading carries no direction",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od067_from_od045",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.45332,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od067_from_od045",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.54949,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od069_from_od035",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.07718,
+    "n_reliable": 7,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od069_from_od035",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.00197,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od069_from_od035",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.06475,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od071_from_od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.53943,
+    "n_reliable": 15,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od071_from_od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.94968,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od071_from_od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.93003,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od077_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.92433,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od077_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.1933,
+    "n_reliable": 20,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od077_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.1933,
+    "n_reliable": 20,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od078_from_od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.1891,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od078_from_od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.31815,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od078_from_od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.36993,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   }
+  ]
+ },
+ {
+  "setting": {
+   "kde_h": 24.0
+  },
+  "score": {
+   "R1_false_alarm": {
+    "k": 0,
+    "n": 40,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.08762453925039232
+   },
+   "R1_suspicious_only": {
+    "k": 0,
+    "n": 40,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.08762453925039232
+   },
+   "R1_insufficient": {
+    "k": 5,
+    "n": 40,
+    "rate": 0.125,
+    "lo": 0.05459419773541284,
+    "hi": 0.26112420670238146
+   },
+   "R2_false_alarm": {
+    "k": 14,
+    "n": 40,
+    "rate": 0.35,
+    "lo": 0.2213433317104915,
+    "hi": 0.5049440300646263
+   },
+   "R3_caught": {
+    "k": 3,
+    "n": 40,
+    "rate": 0.075,
+    "lo": 0.025835556771858226,
+    "hi": 0.19864530159097524
+   },
+   "R3_caught_roi_flagged": {
+    "k": 3,
+    "n": 40,
+    "rate": 0.075,
+    "lo": 0.025835556771858226,
+    "hi": 0.19864530159097524
+   },
+   "R3_caught_opposite_side": {
+    "k": 0,
+    "n": 9,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.2991527535509594
+   },
+   "R4_caught_auto": {
+    "k": 0,
+    "n": 40,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.08762453925039232
+   },
+   "verdicts": {
+    "R1": {
+     "CONSISTENT": 35,
+     "SUSPICIOUS": 0,
+     "INSUFFICIENT": 5,
+     "CONFLICT": 0
+    },
+    "R2": {
+     "CONSISTENT": 22,
+     "SUSPICIOUS": 14,
+     "INSUFFICIENT": 4,
+     "CONFLICT": 0
+    },
+    "R3": {
+     "CONSISTENT": 37,
+     "SUSPICIOUS": 3,
+     "INSUFFICIENT": 0,
+     "CONFLICT": 0
+    },
+    "R4": {
+     "CONSISTENT": 38,
+     "SUSPICIOUS": 0,
+     "INSUFFICIENT": 2,
+     "CONFLICT": 0
+    }
+   },
+   "pass": {
+    "bar1": true,
+    "bar2": false,
+    "bar3": false,
+    "bar4": true,
+    "all": false
+   }
+  },
+  "rows": [
+   {
+    "run": "R1",
+    "image": "od002",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.59914,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.41832,
+    "n_reliable": 19,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od004",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.05477,
+    "n_reliable": 27,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.82663,
+    "n_reliable": 7,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.16739,
+    "n_reliable": 17,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od009",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.71962,
+    "n_reliable": 10,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.60349,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od011",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.88839,
+    "n_reliable": 4,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.34569,
+    "n_reliable": 17,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.45646,
+    "n_reliable": 10,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.31168,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od019",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 5.68289,
+    "n_reliable": 6,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)"
+   },
+   {
+    "run": "R1",
+    "image": "od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.37646,
+    "n_reliable": 27,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.71653,
+    "n_reliable": 30,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.00138,
+    "n_reliable": 14,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od024",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.05707,
+    "n_reliable": 6,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od025",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.54499,
+    "n_reliable": 34,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.32588,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.52261,
+    "n_reliable": 26,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.74628,
+    "n_reliable": 3,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.36148,
+    "n_reliable": 5,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od035",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 5.26146,
+    "n_reliable": 6,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)"
+   },
+   {
+    "run": "R1",
+    "image": "od036",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 1.91548,
+    "n_reliable": 5,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)"
+   },
+   {
+    "run": "R1",
+    "image": "od042",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.18881,
+    "n_reliable": 11,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od044",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.36921,
+    "n_reliable": 8,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.82494,
+    "n_reliable": 13,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od049",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.70117,
+    "n_reliable": 23,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od050",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.58324,
+    "n_reliable": 19,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.43943,
+    "n_reliable": 25,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.62698,
+    "n_reliable": 16,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.52718,
+    "n_reliable": 15,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.36181,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od059",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.51436,
+    "n_reliable": 12,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od060",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 3.12005,
+    "n_reliable": 9,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)"
+   },
+   {
+    "run": "R1",
+    "image": "od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.83904,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od067",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 1.994,
+    "n_reliable": 3,
+    "reason": "the light looks diffuse (overcast, or everything in shade): shading carries no direction"
+   },
+   {
+    "run": "R1",
+    "image": "od069",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.93604,
+    "n_reliable": 6,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od071",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.9581,
+    "n_reliable": 14,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.55596,
+    "n_reliable": 20,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od078",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.48366,
+    "n_reliable": 17,
+    "reason": ""
+   },
+   {
+    "run": "R2",
+    "image": "od002_from_od057",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 4.96848,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od002_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.45591,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od002_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.45591,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od003_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 3.44605,
+    "n_reliable": 20,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od003_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.78509,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od003_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.78509,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od004_from_od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.90889,
+    "n_reliable": 25,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od004_from_od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.59465,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od004_from_od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.73111,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od006_from_od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 2.06945,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od006_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.33916,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od006_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.87849,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od008_from_od031",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 3.16739,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od008_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.27803,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od008_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.27803,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od009_from_od016",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 4.60233,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od009_from_od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.44404,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od009_from_od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.72642,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od010_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.31224,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od010_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.67003,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od010_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.76139,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od011_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 1.16699,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od011_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.91329,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od011_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.66604,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od012_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.46497,
+    "n_reliable": 19,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od012_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.38314,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od012_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.79497,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od015_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 5.60308,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od015_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.25596,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od015_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.25596,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od016_from_od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.31168,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od016_from_od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.8031,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od016_from_od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.88784,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od019_from_od008",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 5.59529,
+    "n_reliable": 7,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od019_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.92453,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od019_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.99953,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od021_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.39976,
+    "n_reliable": 28,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od021_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.7504,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od021_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.78522,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od022_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 2.71653,
+    "n_reliable": 30,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od022_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.38473,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od022_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.39503,
+    "n_reliable": 28,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od023_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.00138,
+    "n_reliable": 14,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od023_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.4775,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od023_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.4736,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od024_from_od012",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 1.05707,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od024_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.95451,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od024_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.71719,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od025_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.54499,
+    "n_reliable": 34,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od025_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.21489,
+    "n_reliable": 35,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od025_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.21489,
+    "n_reliable": 35,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od026_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 3.32588,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od026_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.32437,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od026_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.32437,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od027_from_od023",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.33413,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od027_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.70264,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od027_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.27566,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od031_from_od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.90091,
+    "n_reliable": 3,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od031_from_od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.6682,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od031_from_od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.00118,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od033_from_od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.19881,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od033_from_od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.29974,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od033_from_od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.97511,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od035_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.60771,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od035_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.56568,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od035_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.72362,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od036_from_od045",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 4.26953,
+    "n_reliable": 5,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od036_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.77969,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od036_from_od045",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 0.93018,
+    "n_reliable": 4,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od042_from_od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.97462,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od042_from_od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.58298,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od042_from_od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.52328,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od044_from_od052",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 3.25962,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od044_from_od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.47883,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od044_from_od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.50713,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od045_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.18532,
+    "n_reliable": 13,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od045_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.2185,
+    "n_reliable": 13,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od045_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.32689,
+    "n_reliable": 13,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od049_from_od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.55051,
+    "n_reliable": 23,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od049_from_od021",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 1.857,
+    "n_reliable": 23,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od049_from_od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.4086,
+    "n_reliable": 22,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od050_from_od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.73241,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od050_from_od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.3374,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od050_from_od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.39366,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od052_from_od031",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 2.49708,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od052_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.28526,
+    "n_reliable": 22,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od052_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.17096,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od056_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.4464,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od056_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.75976,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od056_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.52967,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od057_from_od019",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.52718,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od057_from_od019",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.61767,
+    "n_reliable": 14,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od057_from_od019",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.61767,
+    "n_reliable": 14,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od058_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.44427,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od058_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.01932,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od058_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.01932,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od059_from_od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 3.53315,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od059_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.52169,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od059_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.50292,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od060_from_od021",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 1.65415,
+    "n_reliable": 9,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od060_from_od021",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 2.69952,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od060_from_od021",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 4.50053,
+    "n_reliable": 8,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od061_from_od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.2427,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od061_from_od033",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 3.01722,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od061_from_od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.03925,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od067_from_od045",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 1.994,
+    "n_reliable": 3,
+    "reason": "the light looks diffuse (overcast, or everything in shade): shading carries no direction",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od067_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.08119,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od067_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.1835,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od069_from_od035",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.13557,
+    "n_reliable": 7,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od069_from_od035",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.32416,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od069_from_od035",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.67172,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od071_from_od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.26014,
+    "n_reliable": 15,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od071_from_od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.6661,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od071_from_od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.70972,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od077_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.23275,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od077_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.43118,
+    "n_reliable": 20,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od077_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.58028,
+    "n_reliable": 20,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od078_from_od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.72948,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od078_from_od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.4501,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od078_from_od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.2888,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   }
+  ]
+ },
+ {
+  "setting": {
+   "kde_h": 20.0,
+   "tau_panel": 2.14
+  },
+  "score": {
+   "R1_false_alarm": {
+    "k": 4,
+    "n": 40,
+    "rate": 0.1,
+    "lo": 0.03957888759557486,
+    "hi": 0.23052074380473897
+   },
+   "R1_suspicious_only": {
+    "k": 4,
+    "n": 40,
+    "rate": 0.1,
+    "lo": 0.03957888759557486,
+    "hi": 0.23052074380473897
+   },
+   "R1_insufficient": {
+    "k": 4,
+    "n": 40,
+    "rate": 0.1,
+    "lo": 0.03957888759557486,
+    "hi": 0.23052074380473897
+   },
+   "R2_false_alarm": {
+    "k": 8,
+    "n": 40,
+    "rate": 0.2,
+    "lo": 0.10499864973166874,
+    "hi": 0.34757607381856676
+   },
+   "R3_caught": {
+    "k": 3,
+    "n": 40,
+    "rate": 0.075,
+    "lo": 0.025835556771858226,
+    "hi": 0.19864530159097524
+   },
+   "R3_caught_roi_flagged": {
+    "k": 0,
+    "n": 40,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.08762453925039232
+   },
+   "R3_caught_opposite_side": {
+    "k": 1,
+    "n": 9,
+    "rate": 0.1111111111111111,
+    "lo": 0.019890371327130535,
+    "hi": 0.4350062147680601
+   },
+   "R4_caught_auto": {
+    "k": 4,
+    "n": 40,
+    "rate": 0.1,
+    "lo": 0.03957888759557486,
+    "hi": 0.23052074380473897
+   },
+   "verdicts": {
+    "R1": {
+     "CONSISTENT": 32,
+     "SUSPICIOUS": 4,
+     "INSUFFICIENT": 4,
+     "CONFLICT": 0
+    },
+    "R2": {
+     "CONSISTENT": 29,
+     "SUSPICIOUS": 8,
+     "INSUFFICIENT": 3,
+     "CONFLICT": 0
+    },
+    "R3": {
+     "CONSISTENT": 37,
+     "SUSPICIOUS": 3,
+     "INSUFFICIENT": 0,
+     "CONFLICT": 0
+    },
+    "R4": {
+     "CONSISTENT": 35,
+     "SUSPICIOUS": 4,
+     "INSUFFICIENT": 1,
+     "CONFLICT": 0
+    }
+   },
+   "pass": {
+    "bar1": true,
+    "bar2": false,
+    "bar3": false,
+    "bar4": true,
+    "all": false
+   }
+  },
+  "rows": [
+   {
+    "run": "R1",
+    "image": "od002",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.89054,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.46235,
+    "n_reliable": 19,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od004",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.20585,
+    "n_reliable": 27,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.93421,
+    "n_reliable": 7,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.99132,
+    "n_reliable": 17,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od009",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.98366,
+    "n_reliable": 10,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od010",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.36504,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od011",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.88869,
+    "n_reliable": 4,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.18444,
+    "n_reliable": 17,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.01829,
+    "n_reliable": 10,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.50024,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od019",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.50139,
+    "n_reliable": 6,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.46222,
+    "n_reliable": 27,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.47041,
+    "n_reliable": 30,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.10149,
+    "n_reliable": 14,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od024",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.10464,
+    "n_reliable": 6,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od025",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.02359,
+    "n_reliable": 34,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.59791,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.14372,
+    "n_reliable": 26,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.84118,
+    "n_reliable": 3,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.37008,
+    "n_reliable": 5,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od035",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 6.41939,
+    "n_reliable": 6,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)"
+   },
+   {
+    "run": "R1",
+    "image": "od036",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 2.03643,
+    "n_reliable": 5,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)"
+   },
+   {
+    "run": "R1",
+    "image": "od042",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.5551,
+    "n_reliable": 11,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od044",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.70391,
+    "n_reliable": 8,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.04747,
+    "n_reliable": 13,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od049",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.66293,
+    "n_reliable": 23,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od050",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.15661,
+    "n_reliable": 19,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.09459,
+    "n_reliable": 25,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.75125,
+    "n_reliable": 16,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.28301,
+    "n_reliable": 15,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.25419,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od059",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.15291,
+    "n_reliable": 12,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od060",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 4.27498,
+    "n_reliable": 9,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)"
+   },
+   {
+    "run": "R1",
+    "image": "od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.01317,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od067",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 2.07926,
+    "n_reliable": 3,
+    "reason": "the light looks diffuse (overcast, or everything in shade): shading carries no direction"
+   },
+   {
+    "run": "R1",
+    "image": "od069",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.57249,
+    "n_reliable": 6,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od071",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.16363,
+    "n_reliable": 14,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.91795,
+    "n_reliable": 20,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od078",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.3264,
+    "n_reliable": 17,
+    "reason": ""
+   },
+   {
+    "run": "R2",
+    "image": "od002_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.76158,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od002_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.63932,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od002_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.63932,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od003_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 3.46235,
+    "n_reliable": 20,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od003_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.96039,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od003_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.96039,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od004_from_od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.59772,
+    "n_reliable": 25,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od004_from_od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.01063,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od004_from_od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.31603,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od006_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.80952,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od006_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.63843,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od006_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.98345,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od008_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.99132,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od008_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.14528,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od008_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.14528,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od009_from_od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.9875,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od009_from_od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.57193,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od009_from_od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.86022,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od010_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.52025,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od010_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.92868,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od010_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.27878,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od011_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 1.21049,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od011_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.06786,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od011_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.73557,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od012_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.52841,
+    "n_reliable": 19,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od012_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.73548,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od012_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.96867,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od015_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.29535,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od015_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.77994,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od015_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.77994,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od016_from_od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.50024,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od016_from_od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.7774,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od016_from_od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.95941,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od019_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.24551,
+    "n_reliable": 7,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od019_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.48102,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od019_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.31597,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od021_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.50447,
+    "n_reliable": 28,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od021_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.83038,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od021_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.91408,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od022_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.47041,
+    "n_reliable": 30,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od022_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.4125,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od022_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.42729,
+    "n_reliable": 28,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od023_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.10149,
+    "n_reliable": 14,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od023_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.4808,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od023_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.48233,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od024_from_od012",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 1.10464,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od024_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.15575,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od024_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.15575,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od025_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.02359,
+    "n_reliable": 34,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od025_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.71557,
+    "n_reliable": 35,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od025_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.71557,
+    "n_reliable": 35,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od026_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.59791,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od026_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.82286,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od026_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.73802,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od027_from_od023",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.5323,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od027_from_od023",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.75198,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od027_from_od023",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.87837,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od031_from_od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.98401,
+    "n_reliable": 3,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od031_from_od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.934,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od031_from_od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.24032,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od033_from_od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.28785,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od033_from_od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.1357,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od033_from_od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.10058,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od035_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.60961,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od035_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.64617,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od035_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.68861,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od036_from_od045",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 5.53247,
+    "n_reliable": 5,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od036_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.53838,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od036_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.22125,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od042_from_od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.09634,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od042_from_od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.56319,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od042_from_od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.56319,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od044_from_od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.2861,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od044_from_od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.59622,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od044_from_od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.6727,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od045_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.85562,
+    "n_reliable": 13,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od045_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.4701,
+    "n_reliable": 13,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od045_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.61657,
+    "n_reliable": 13,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od049_from_od021",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.61601,
+    "n_reliable": 23,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od049_from_od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.7763,
+    "n_reliable": 23,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od049_from_od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.99321,
+    "n_reliable": 22,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od050_from_od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.2334,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od050_from_od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.27886,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od050_from_od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.38187,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od052_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.09459,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od052_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.09522,
+    "n_reliable": 22,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od052_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.1668,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od056_from_od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.70235,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od056_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.01446,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od056_from_od015",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.67717,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od057_from_od019",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.4416,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od057_from_od019",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.6879,
+    "n_reliable": 14,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od057_from_od019",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.6879,
+    "n_reliable": 14,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od058_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.0283,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od058_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.85513,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od058_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.85513,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od059_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.81375,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od059_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.22037,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od059_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.89435,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od060_from_od021",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 3.90858,
+    "n_reliable": 9,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od060_from_od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.61747,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od060_from_od021",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 5.52809,
+    "n_reliable": 8,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od061_from_od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.16103,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od061_from_od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.94325,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od061_from_od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.02225,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od067_from_od045",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 2.07926,
+    "n_reliable": 3,
+    "reason": "the light looks diffuse (overcast, or everything in shade): shading carries no direction",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od067_from_od045",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.3551,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od067_from_od045",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.39263,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od069_from_od035",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.12252,
+    "n_reliable": 7,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od069_from_od035",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.69344,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od069_from_od035",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.88011,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od071_from_od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.86495,
+    "n_reliable": 15,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od071_from_od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.83219,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od071_from_od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.893,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od077_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.09321,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od077_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.72307,
+    "n_reliable": 20,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od077_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.72307,
+    "n_reliable": 20,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od078_from_od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.50526,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od078_from_od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.36569,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od078_from_od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.37929,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   }
+  ]
+ },
+ {
+  "setting": {
+   "kde_h": 22.0,
+   "tau_panel": 2.14
+  },
+  "score": {
+   "R1_false_alarm": {
+    "k": 0,
+    "n": 40,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.08762453925039232
+   },
+   "R1_suspicious_only": {
+    "k": 0,
+    "n": 40,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.08762453925039232
+   },
+   "R1_insufficient": {
+    "k": 5,
+    "n": 40,
+    "rate": 0.125,
+    "lo": 0.05459419773541284,
+    "hi": 0.26112420670238146
+   },
+   "R2_false_alarm": {
+    "k": 4,
+    "n": 40,
+    "rate": 0.1,
+    "lo": 0.03957888759557486,
+    "hi": 0.23052074380473897
+   },
+   "R3_caught": {
+    "k": 0,
+    "n": 40,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.08762453925039232
+   },
+   "R3_caught_roi_flagged": {
+    "k": 0,
+    "n": 40,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.08762453925039232
+   },
+   "R3_caught_opposite_side": {
+    "k": 0,
+    "n": 9,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.2991527535509594
+   },
+   "R4_caught_auto": {
+    "k": 1,
+    "n": 40,
+    "rate": 0.025,
+    "lo": 0.0044267174077949195,
+    "hi": 0.1288165948800778
+   },
+   "verdicts": {
+    "R1": {
+     "CONSISTENT": 35,
+     "SUSPICIOUS": 0,
+     "INSUFFICIENT": 5,
+     "CONFLICT": 0
+    },
+    "R2": {
+     "CONSISTENT": 32,
+     "SUSPICIOUS": 4,
+     "INSUFFICIENT": 4,
+     "CONFLICT": 0
+    },
+    "R3": {
+     "CONSISTENT": 40,
+     "SUSPICIOUS": 0,
+     "INSUFFICIENT": 0,
+     "CONFLICT": 0
+    },
+    "R4": {
+     "CONSISTENT": 37,
+     "SUSPICIOUS": 1,
+     "INSUFFICIENT": 2,
+     "CONFLICT": 0
+    }
+   },
+   "pass": {
+    "bar1": true,
+    "bar2": true,
+    "bar3": false,
+    "bar4": true,
+    "all": false
+   }
+  },
+  "rows": [
+   {
+    "run": "R1",
+    "image": "od002",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.72873,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.43997,
+    "n_reliable": 19,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od004",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.11851,
+    "n_reliable": 27,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.87834,
+    "n_reliable": 7,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.5526,
+    "n_reliable": 17,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od009",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.82093,
+    "n_reliable": 10,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.0191,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od011",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.90277,
+    "n_reliable": 4,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.26897,
+    "n_reliable": 17,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.71112,
+    "n_reliable": 10,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.33046,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od019",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 6.01144,
+    "n_reliable": 6,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)"
+   },
+   {
+    "run": "R1",
+    "image": "od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.38832,
+    "n_reliable": 27,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.05212,
+    "n_reliable": 30,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.04683,
+    "n_reliable": 14,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od024",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.05636,
+    "n_reliable": 6,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od025",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.71137,
+    "n_reliable": 34,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.78942,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.78424,
+    "n_reliable": 26,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.78462,
+    "n_reliable": 3,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.36538,
+    "n_reliable": 5,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od035",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 5.80849,
+    "n_reliable": 6,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)"
+   },
+   {
+    "run": "R1",
+    "image": "od036",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 1.97615,
+    "n_reliable": 5,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)"
+   },
+   {
+    "run": "R1",
+    "image": "od042",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.2658,
+    "n_reliable": 11,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od044",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.51466,
+    "n_reliable": 8,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.8883,
+    "n_reliable": 13,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od049",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.25557,
+    "n_reliable": 23,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od050",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.88283,
+    "n_reliable": 19,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.67911,
+    "n_reliable": 25,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.23842,
+    "n_reliable": 16,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.80149,
+    "n_reliable": 15,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.77711,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od059",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.76148,
+    "n_reliable": 12,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od060",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 3.51481,
+    "n_reliable": 9,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)"
+   },
+   {
+    "run": "R1",
+    "image": "od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.81196,
+    "n_reliable": 9,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od067",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 2.03251,
+    "n_reliable": 3,
+    "reason": "the light looks diffuse (overcast, or everything in shade): shading carries no direction"
+   },
+   {
+    "run": "R1",
+    "image": "od069",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.21917,
+    "n_reliable": 6,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od071",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.55365,
+    "n_reliable": 14,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.55359,
+    "n_reliable": 20,
+    "reason": ""
+   },
+   {
+    "run": "R1",
+    "image": "od078",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.43364,
+    "n_reliable": 17,
+    "reason": ""
+   },
+   {
+    "run": "R2",
+    "image": "od002_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.31507,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od002_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.60612,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od002_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.60612,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od003_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 3.46925,
+    "n_reliable": 20,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od003_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.34102,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od003_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.2676,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od004_from_od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.2929,
+    "n_reliable": 25,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od004_from_od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.77609,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od004_from_od061",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.97171,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od006_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.39592,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od006_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.47188,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od006_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.97956,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od008_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.5526,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od008_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.68238,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od008_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.68238,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od009_from_od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.35482,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od009_from_od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.50313,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od009_from_od016",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.76862,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od010_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.35264,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od010_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.82652,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od010_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.92318,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od011_from_od056",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 1.1899,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od011_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.94224,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od011_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.68227,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od012_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.40106,
+    "n_reliable": 19,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od012_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.59923,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od012_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.81915,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od015_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.86192,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od015_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.47326,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od015_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.47326,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od016_from_od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.33046,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od016_from_od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.76649,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od016_from_od027",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.89221,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od019_from_od008",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 5.92907,
+    "n_reliable": 7,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od019_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.19422,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od019_from_od008",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.28853,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od021_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.47962,
+    "n_reliable": 28,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od021_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.78484,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od021_from_od057",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.84343,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od022_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.05212,
+    "n_reliable": 30,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od022_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.84513,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od022_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.85735,
+    "n_reliable": 28,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od023_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.04683,
+    "n_reliable": 14,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od023_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.91723,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od023_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.91569,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od024_from_od012",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": true,
+    "S_img": 1.05636,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od024_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.9016,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od024_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.94549,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od025_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.71137,
+    "n_reliable": 34,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od025_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.45068,
+    "n_reliable": 35,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od025_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.45068,
+    "n_reliable": 35,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od026_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.78942,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od026_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.62786,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od026_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.55064,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od027_from_od023",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.44758,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od027_from_od023",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.27942,
+    "n_reliable": 27,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od027_from_od023",
+    "verdict": "SUSPICIOUS",
+    "roi_flagged": false,
+    "S_img": 6.73522,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od031_from_od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.93447,
+    "n_reliable": 3,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od031_from_od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.78673,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od031_from_od003",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.10879,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od033_from_od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 0.21637,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od033_from_od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.16851,
+    "n_reliable": 5,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od033_from_od010",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.02797,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od035_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.11191,
+    "n_reliable": 6,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od035_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.2178,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od035_from_od056",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.29346,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od036_from_od045",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 4.8529,
+    "n_reliable": 5,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od036_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.12073,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od036_from_od045",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 1.06518,
+    "n_reliable": 4,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od042_from_od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.41362,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od042_from_od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.60508,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od042_from_od022",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.541,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od044_from_od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.09093,
+    "n_reliable": 8,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od044_from_od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.60078,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od044_from_od052",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.52582,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od045_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.51831,
+    "n_reliable": 13,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od045_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.33444,
+    "n_reliable": 13,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od045_from_od012",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.45654,
+    "n_reliable": 13,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od049_from_od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.149,
+    "n_reliable": 23,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od049_from_od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.66848,
+    "n_reliable": 23,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od049_from_od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 1.64987,
+    "n_reliable": 22,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od050_from_od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.01571,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od050_from_od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.29116,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od050_from_od006",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.38772,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od052_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.78067,
+    "n_reliable": 26,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od052_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.16908,
+    "n_reliable": 22,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od052_from_od031",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.16908,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od056_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.2649,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od056_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.35279,
+    "n_reliable": 17,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od056_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.26088,
+    "n_reliable": 18,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od057_from_od019",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.94931,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od057_from_od019",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.10558,
+    "n_reliable": 14,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od057_from_od019",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.10558,
+    "n_reliable": 14,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od058_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.57114,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od058_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.4237,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od058_from_od077",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.4237,
+    "n_reliable": 9,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od059_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.61086,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od059_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.76051,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od059_from_od015",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.5396,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od060_from_od021",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 1.72631,
+    "n_reliable": 9,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od060_from_od021",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.11115,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od060_from_od021",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 5.10686,
+    "n_reliable": 8,
+    "reason": "the regions together do not pin down a light direction (consensus too broad)",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od061_from_od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.20422,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od061_from_od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 2.99223,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od061_from_od033",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.01707,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od067_from_od045",
+    "verdict": "INSUFFICIENT",
+    "roi_flagged": false,
+    "S_img": 2.03251,
+    "n_reliable": 3,
+    "reason": "the light looks diffuse (overcast, or everything in shade): shading carries no direction",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od067_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.23568,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od067_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 6.27285,
+    "n_reliable": 4,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od069_from_od035",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.12775,
+    "n_reliable": 7,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R3",
+    "image": "od069_from_od035",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.55405,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R4",
+    "image": "od069_from_od035",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.39657,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": true
+   },
+   {
+    "run": "R2",
+    "image": "od071_from_od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.37268,
+    "n_reliable": 15,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od071_from_od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.74015,
+    "n_reliable": 11,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od071_from_od026",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.79122,
+    "n_reliable": 10,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od077_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.34196,
+    "n_reliable": 21,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od077_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.01149,
+    "n_reliable": 20,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od077_from_od045",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 5.01149,
+    "n_reliable": 20,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R2",
+    "image": "od078_from_od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.95841,
+    "n_reliable": 16,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R3",
+    "image": "od078_from_od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 3.41337,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   },
+   {
+    "run": "R4",
+    "image": "od078_from_od058",
+    "verdict": "CONSISTENT",
+    "roi_flagged": false,
+    "S_img": 4.32871,
+    "n_reliable": 12,
+    "reason": "",
+    "opposite": false
+   }
+  ]
+ }
+]

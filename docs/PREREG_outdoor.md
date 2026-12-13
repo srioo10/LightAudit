@@ -79,3 +79,13 @@ that order with a usable object (same object rule as above) is used. Bar 3 (R3 c
 spliced test photos; the opposite-side subset is reported separately. This makes bar 3 harder, not easier: many
 pairs will have similar light, which a lighting check cannot see. Two Commons credit strings of the same person
 (Jim.henderson, Sandor Somkuti) count as one photographer.
+
+## Amendment 2 (13 Dec 2026, after calibration work, before any test photo is audited)
+
+Frozen for the test run: the code at the commit that adds this section. Real-photo changes, all chosen on the
+calibration half only (`eval/outdoor_tune.py`, numbers in `docs/RESULT_outdoor.md`): sky regions are excluded
+(smooth blue or plain-cloud regions at the top of the frame), the several-lights shadow test is off for real
+photos, the KDE bandwidth for real photos is 22 deg (smallest of 14 / 18 / 20 / 22 / 24 that kept both
+calibration false-alarm rates at or under 10%), and the marked-area panel alert level is 2.14 (90% conformal level
+on the 40 clean calibration areas). Bars and runs are unchanged. On the calibration half this setting caught 0 of
+40 splices, so bar 3 is expected to fail; the test is run anyway and reported as it comes out.

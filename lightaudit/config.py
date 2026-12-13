@@ -30,6 +30,9 @@ class Config:
     N_exact: int = 1200  # spec says "up to 2000"; 1200 halves the cost with no visible change (logged)
     # regions
     min_region_px: int = 800
+    # sky: smooth (median Sobel gradient of luminance) and starting in the top part of the frame
+    sky_top_frac: float = 0.35
+    sky_grad_max: float = 0.06
     max_region_frac: float = 0.7
     ring_px: int = 20
     # normals
@@ -144,6 +147,7 @@ def calibrated(cfg: Config | None = None, calib: dict | None = None, alpha: floa
 
 
 CALIB_REAL_PANEL = Path(__file__).resolve().parent / "calib_real_panel.json"
+CALIB_REAL_OUTDOOR = Path(__file__).resolve().parent / "calib_real_outdoor.json"
 
 
 def real_panel(cfg: Config) -> Config:
@@ -152,5 +156,13 @@ def real_panel(cfg: Config) -> Config:
     if not CALIB_REAL_PANEL.exists():
         return cfg
     c = json.loads(CALIB_REAL_PANEL.read_text())
-    return replace(cfg, tau_panel_T=float(c["tau_panel_T_10"]), tau_panel_Tr=float(c["tau_panel_Tr_10"]),
-                   tau_panel_S=float(c.get("tau_panel_S_10", cfg.tau_panel_S)))
+    cfg = replace(cfg, tau_panel_T=float(c["tau_panel_T_10"]), tau_panel_Tr=float(c["tau_panel_Tr_10"]),
+                  tau_panel_S=float(c.get("tau_panel_S_10", cfg.tau_panel_S)))
+    if not CALIB_REAL_OUTDOOR.exists():
+        return cfg
+    o = json.loads(CALIB_REAL_OUTDOOR.read_text())
+    # outdoor photos (docs/RESULT_outdoor.md): predicted normals are far noisier than the synthetic ones the KDE
+    # bandwidth was calibrated on, so region posteriors were overconfident and clean photos flagged; the
+    # several-lights shadow test assumes evenly coloured ground (real paving scored 0.73-0.88 on one-sun photos
+    # against a synthetic threshold of 0.29), so it is off (1.0 = the score's maximum)
+    return replace(cfg, kde_h=float(o["kde_h"]), tau_panel=float(o["tau_panel"]), shadow_levels_max=1.0)

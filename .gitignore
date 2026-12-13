@@ -35,3 +35,6 @@ data/outdoor/*
 !data/outdoor/manifest.json
 !data/outdoor/*.md
 !data/outdoor/picks.txt
+!data/outdoor/runs/
+data/outdoor/runs/*
+!data/outdoor/runs/*.json

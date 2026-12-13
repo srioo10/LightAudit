@@ -1,0 +1,8 @@
+{
+ "kde_h": 22.0,
+ "tau_panel": 2.14,
+ "n_cal_photos": 40,
+ "n_cal_splices": 40,
+ "rule": "kde_h: smallest of 14/18/20/22/24 with cal false alarms <= 10% both without (R1) and with (R2) a marked area; tau_panel: conformal 90% level of the marked-area panel score on the 40 clean calibration areas (None counted as 0)",
+ "source": "docs/RESULT_outdoor.md, eval/outdoor_tune.py on the calibration half of data/outdoor/manifest.json"
+}
