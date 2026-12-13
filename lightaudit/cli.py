@@ -130,6 +130,7 @@ def audit_image(image: Path, name: str | None = None, roi: Path | None = None, r
         atk = attack_suite(res, rid, reaudit)
     name = name or f"real_{Path(image).stem}"
     f = res["fusion"]
+    say(f"verdict: {f['verdict']}")
     d = write_bundle(res, name, title or Path(image).name,
                      description or f"Real photo, ground truth unknown. Audit verdict: {f['verdict']}.", "real", atk,
                      **({"root": root} if root else {}))

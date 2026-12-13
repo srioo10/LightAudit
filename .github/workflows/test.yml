@@ -9,6 +9,6 @@ jobs:
         with: { python-version: "3.12" }
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
-      - run: pip install -r requirements-core.txt
+      - run: pip install -e '.[test]'
       - run: python -m pytest
       - run: node viewer/tests/parity.test.mjs

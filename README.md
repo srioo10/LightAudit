@@ -8,21 +8,38 @@ Checks whether every part of a photo was lit by the same light. A pasted-in obje
 
 Verdicts: `CONSISTENT`, `SUSPICIOUS`, `INSUFFICIENT`, `CONFLICT`. A flag means "send for human review", never "this is fraud".
 
-## Run locally
+## Install
+
+Needs Python 3.10 or newer.
 
 ```bash
-pip install -r requirements-core.txt
-python -m lightaudit.cli serve        # open http://127.0.0.1:8000
+git clone https://github.com/srioo10/LightAudit.git
+cd LightAudit
+python -m venv .venv && . .venv/bin/activate
+pip install -e .
+```
+
+Install it editable (`-e`): the server and the viewer read `viewer/` and `bundles/` from the checkout.
+On Windows, `setup.ps1` does the same steps.
+
+Optional neural models give better surface normals on real photos. They pull in torch and several GB of weights:
+`pip install -r requirements-models.txt`. Without them the tool falls back to simpler estimates and returns
+`INSUFFICIENT` more often.
+
+## Quick start
+
+```bash
+lightaudit serve        # open http://127.0.0.1:8000
 ```
 
 Audit your own photo:
 
 ```bash
-python -m lightaudit.cli audit --image photo.jpg --html
-python -m lightaudit.cli audit --image photo.jpg --roi dent_mask.png   # check one marked area
+lightaudit audit --image photo.jpg --html
+lightaudit audit --image photo.jpg --roi dent_mask.png   # check one marked area
 ```
 
-Optional neural models (better surface normals): `pip install -r requirements-models.txt`.
+The verdict is printed, and the full result is written to `bundles/real_<name>/` for the viewer.
 
 ## Results
 
@@ -54,7 +71,7 @@ than unedited ones, before or after. The old 82% "caught" was noise; it flagged 
 ## Tests
 
 ```bash
-pip install -r requirements-core.txt
+pip install -e '.[test]'
 python -m pytest                       # 72 tests
 node viewer/tests/parity.test.mjs      # JS viewer matches the Python pipeline (506 checks)
 ```
@@ -77,4 +94,11 @@ docs/         method, limitations, literature (docs/dev: build log and spec)
 Needs one dominant light (outdoor sun works best). Overcast, indoor and flat scenes often return `INSUFFICIENT`.
 A forger who re-lights the pasted region can pass. Details: [docs/LIMITATIONS.md](docs/LIMITATIONS.md).
 
-MIT licensed. Third-party code and photos: [THIRD_PARTY.md](THIRD_PARTY.md).
+## Status
+
+Version 1.0.0. Works on synthetic and lab scenes (results above). Not ready for outdoor photos. See
+[CHANGELOG.md](CHANGELOG.md).
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). Third-party code and photos: [THIRD_PARTY.md](THIRD_PARTY.md).

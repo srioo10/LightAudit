@@ -10,9 +10,12 @@ requires-python = ">=3.10"
 readme = "README.md"
 license = "MIT"
 dependencies = [
-    "numpy", "scipy", "scikit-learn", "scikit-image", "opencv-python", "pillow",
-    "matplotlib", "tqdm", "fastapi", "uvicorn", "python-multipart", "pandas",
+    "numpy>=1.26,<3", "scipy>=1.11", "scikit-learn>=1.4", "scikit-image>=0.22", "opencv-python>=4.8",
+    "pillow>=10", "matplotlib>=3.8", "tqdm", "fastapi>=0.110", "uvicorn>=0.27", "python-multipart", "pandas>=2",
 ]
+
+[project.scripts]
+lightaudit = "lightaudit.cli:main"
 
 [project.optional-dependencies]
 models = ["torch", "torchvision", "transformers", "diffusers", "accelerate", "geffnet"]
