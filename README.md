@@ -96,8 +96,7 @@ A forger who re-lights the pasted region can pass. Details: [docs/LIMITATIONS.md
 
 ## Status
 
-Version 1.0.0. Works on synthetic and lab scenes (results above). Not ready for outdoor photos. See
-[CHANGELOG.md](CHANGELOG.md).
+Works on synthetic and lab scenes (results above). Not ready for outdoor photos.
 
 ## Licence
 
