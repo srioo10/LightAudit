@@ -22,10 +22,11 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import numpy as np
 from fastapi import Body, FastAPI, File, Form, HTTPException, UploadFile
-from fastapi.responses import RedirectResponse
+from fastapi.responses import JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 
 from .config import ROOT, Config
@@ -38,6 +39,7 @@ JOB_RE = re.compile(r"^[0-9a-f]{32}$")
 NORMAL_BACKENDS = {"dsine", "stablenormal", "marigold", "depth_anything"}
 REGION_BACKENDS = {"sam", "slic"}
 ATTACK_VARIANTS = ("T1", "T3a", "T4")
+MAX_PIXELS = 64_000_000   # a 50 MP phone photo fits
 STATIC = {"/viewer": ROOT / "viewer", "/bundles": BUNDLES, "/docs": ROOT / "docs",
           "/results": ROOT / "data" / "results", "/data/results": ROOT / "data" / "results"}
 STAGES = ["estimating surface normals", "proposing regions", "estimating per-region light directions"]
@@ -71,6 +73,9 @@ def _decode_image(data: bytes) -> tuple[str, tuple[int, int]]:
     ext = {"JPEG": ".jpg", "MPO": ".jpg", "PNG": ".png", "WEBP": ".webp", "BMP": ".bmp", "TIFF": ".tif"}.get(fmt)
     if ext is None:
         raise ValueError(f"unsupported image format {fmt}")
+    # a few hundred KB can declare 13000x13000 pixels, which the audit would then try to hold in memory
+    if not 0 < size[0] * size[1] <= MAX_PIXELS:
+        raise ValueError(f"image is {size[0]}x{size[1]}, more than {MAX_PIXELS // 1_000_000} megapixels")
     return ext, size
 
 
@@ -199,6 +204,8 @@ def attack_bundle(name: str, region_id: int, variants, sigma_att: float = 0.0, r
     d = Path(root) / name
     if not (d / "manifest.json").is_file():
         raise FileNotFoundError(f"no bundle named {name}")
+    if not isinstance(variants, (str, list, tuple)) or not all(isinstance(v, str) for v in variants):
+        raise ValueError(f"variants must be among {ATTACK_VARIANTS}")
     variants = [v.strip() for v in (variants.split(",") if isinstance(variants, str) else variants) if v.strip()]
     bad = [v for v in variants if v not in ATTACK_VARIANTS]
     if bad or not variants:
@@ -263,6 +270,14 @@ def create_app() -> FastAPI:
 
     app = FastAPI(title="LightAudit", version=__version__,
                   description="Lighting-consistency audit. A flag means 'send for human review', never 'fraud'.")
+
+    @app.middleware("http")
+    async def same_origin_posts(request, call_next):
+        # any web page could otherwise post uploads to this local server; browsers send Origin on such posts
+        origin = request.headers.get("origin")
+        if request.method == "POST" and origin and urlsplit(origin).netloc != request.headers.get("host"):
+            return JSONResponse({"detail": "cross-site request refused"}, status_code=403)
+        return await call_next(request)
 
     @app.middleware("http")
     async def revalidate(request, call_next):

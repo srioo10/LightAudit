@@ -73,3 +73,25 @@ def test_sanitize_stem():
     assert server.sanitize_stem("../../evil name!.png") == "evil_name"
     assert server.sanitize_stem(None) == "upload"
     assert server.sanitize_stem("....") == "upload"
+
+
+def _png(w, h):
+    from PIL import Image
+    b = io.BytesIO(); Image.new("L", (w, h)).save(b, "PNG"); return b.getvalue()
+
+
+def test_other_sites_cannot_post(client):
+    r = client.post("/api/audit", files={"image": ("a.png", _png(8, 8), "image/png")}, headers={"Origin": "http://evil.example"})
+    assert r.status_code == 403
+    r = client.post("/api/attack", json={"bundle": "x", "region": 1}, headers={"Origin": "http://evil.example"})
+    assert r.status_code == 403
+
+
+def test_small_file_claiming_huge_size_is_refused():
+    with pytest.raises(ValueError, match="megapixels"):
+        server._decode_image(_png(13000, 13000))   # about 200 KB of zeros
+
+
+def test_bad_variants_are_a_400(client):
+    for v in (None, 123, [1]):
+        assert client.post("/api/attack", json={"bundle": "nope", "region": 1, "variants": v}).status_code in (400, 404)
